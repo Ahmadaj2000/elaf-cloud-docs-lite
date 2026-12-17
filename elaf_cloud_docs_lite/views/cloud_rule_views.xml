@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_cloud_rule_list" model="ir.ui.view">
+        <field name="name">elaf.cloud.rule.list</field>
+        <field name="model">elaf.cloud.rule</field>
+        <field name="arch" type="xml">
+            <tree string="Folder rules">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="model_id"/>
+                <field name="account_id"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="direction"/>
+                <field name="storage_mode"/>
+                <field name="file_count" string="Files"/>
+                <field name="pending_count" string="Pending"/>
+                <field name="failed_count" string="Failed"/>
+                <field name="active" widget="boolean_toggle"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_cloud_rule_form" model="ir.ui.view">
+        <field name="name">elaf.cloud.rule.form</field>
+        <field name="model">elaf.cloud.rule</field>
+        <field name="arch" type="xml">
+            <form string="Folder rule">
+                <header/>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_open_files" type="object" class="oe_stat_button" icon="fa-files-o">
+                            <field name="file_count" widget="statinfo" string="Files"/>
+                        </button>
+                        <button name="action_open_jobs" type="object" class="oe_stat_button" icon="fa-tasks">
+                            <field name="pending_count" widget="statinfo" string="Pending"/>
+                        </button>
+                    </div>
+                    <widget name="web_ribbon" title="Archived" bg_color="bg-danger" attrs="{'invisible': [('active', '=', True)]}"/>
+                    <field name="active" invisible="1"/>
+                    <field name="edition_is_pro" invisible="1"/>
+                    <field name="model_name" invisible="1"/>
+                    <field name="company_id" invisible="1"/>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="e.g. Sales orders to Google Drive"/></h1>
+                    </div>
+                    <group>
+                        <group string="What">
+                            <field name="model_id" options="{'no_create': True, 'no_open': True}"/>
+                            <field name="domain" widget="domain" options="{'model': 'model_name'}" attrs="{'invisible': [('model_name', 'in', [False, ''])]}"/>
+                            <field name="sequence"/>
+                        </group>
+                        <group string="Where">
+                            <field name="account_id" options="{'no_create': True}"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                            <field name="folder_template"/>
+                            <field name="template_preview" attrs="{'invisible': [('template_preview', 'in', [False, ''])]}"/>
+                        </group>
+                    </group>
+                    <group string="How">
+                        <group>
+                            <field name="direction" attrs="{'readonly': [('edition_is_pro', '=', False)]}"/>
+                            <field name="storage_mode" attrs="{'readonly': [('edition_is_pro', '=', False)]}"/>
+                            <field name="delete_cloud_copy"/>
+                        </group>
+                        <group>
+                            <field name="on_archive" attrs="{'readonly': [('edition_is_pro', '=', False)]}"/>
+                            <field name="on_delete" attrs="{'readonly': [('edition_is_pro', '=', False)]}"/>
+                        </group>
+                    </group>
+                    <div class="alert alert-light border small" role="status" attrs="{'invisible': [('edition_is_pro', '=', True)]}">
+                        Lite edition: Odoo → Cloud, keeping a copy in Odoo, folders kept when records are archived or deleted.
+                        Two-way sync, cloud-only storage and folder lifecycle options are part of the Pro edition.
+                    </div>
+                    <div class="text-muted small">
+                        Attachments of the matching records are uploaded into the record folder, by the sync queue
+                        (every few minutes). Binary fields (images, PDF fields) are not synced: only the record's attachments.
+                        The first matching rule (lowest sequence) wins.
+                    </div>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_cloud_rule_search" model="ir.ui.view">
+        <field name="name">elaf.cloud.rule.search</field>
+        <field name="model">elaf.cloud.rule</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="model_id"/>
+                <field name="account_id"/>
+                <filter name="archived" string="Archived" domain="[('active', '=', False)]"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_cloud_rule" model="ir.actions.act_window">
+        <field name="name">Folder rules</field>
+        <field name="res_model">elaf.cloud.rule</field>
+        <field name="view_mode">tree,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Choose which records send their files to the cloud</p>
+            <p>A rule picks a model (for example Sales Orders), an optional filter and a folder template.</p>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_elaf_cloud" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.elaf.cloud</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="61"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[hasclass('settings')]" position="inside">
+                <div class="app_settings_block" data-string="Cloud Documents" string="Cloud Documents"
+                     data-key="elaf_cloud_docs_lite" groups="base.group_system">
+                    <h2>Sync queue</h2>
+                    <div class="row mt16 o_settings_container" name="elaf_cloud_queue">
+                        <div class="col-12 col-lg-6 o_setting_box" id="elaf_cloud_interval">
+                            <div class="o_setting_right_pane">
+                                <label for="elaf_cloud_interval"/>
+                                <div class="text-muted">How often the queue sends new and changed attachments. Uploads never run inside a user's request.</div>
+                                <div class="content-group">
+                                    <div class="mt8"><field name="elaf_cloud_interval"/></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-lg-6 o_setting_box" id="elaf_cloud_batch">
+                            <div class="o_setting_right_pane">
+                                <label for="elaf_cloud_batch"/>
+                                <div class="text-muted">Upper bound of jobs handled per account and run (1 to 500).</div>
+                                <div class="content-group">
+                                    <div class="mt8"><field name="elaf_cloud_batch"/></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <h2>Connections</h2>
+                    <div class="row mt16 o_settings_container" name="elaf_cloud_connections">
+                        <div class="col-12 col-lg-6 o_setting_box" id="elaf_cloud_redirect">
+                            <div class="o_setting_right_pane">
+                                <label for="elaf_cloud_redirect_uri"/>
+                                <div class="text-muted">Paste this address as the redirect URI of your own app registration (Google Cloud project).</div>
+                                <div class="content-group">
+                                    <div class="mt8"><field name="elaf_cloud_redirect_uri" widget="CopyClipboardChar"/></div>
+                                    <div class="mt8">
+                                        <button name="%(elaf_cloud_docs_lite.action_cloud_account)d" type="action"
+                                                string="Cloud accounts" class="btn-link" icon="fa-arrow-right"/>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="action_cloud_settings" model="ir.actions.act_window">
+        <field name="name">Settings</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="target">inline</field>
+        <field name="context">{'module': 'elaf_cloud_docs_lite', 'bin_size': False}</field>
+    </record>
+</odoo>

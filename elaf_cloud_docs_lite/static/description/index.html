@@ -1,0 +1,190 @@
+<section class="container" style="font-family:-apple-system, &#39;Segoe UI&#39;, Roboto, &#39;Helvetica Neue&#39;, Arial, sans-serif; color:#1F2933; font-size:16px">
+
+  <div class="row">
+    <div class="col-12 text-center">
+      <img src="banner.png" alt="Cloud Documents Lite banner" class="img-fluid rounded border mb-4">
+      <h1 class="mb-2" style="color:#1F2933; font-size:32px; font-weight:700">Cloud Documents Lite</h1>
+      <p class="mb-2" style="color:#0b7285; font-size:14px; font-weight:600">LITE EDITION</p>
+      <p class="lead mb-3" style="color:#52606D">Store the attachments of your Odoo records in your own Google Drive, automatically: one folder per record, every upload queued, verified and logged, and each user sees the files of the records they may read.</p>
+      <span class="badge border m-1 p-2" style="color:#1F2933; font-size:13px; font-weight:500; border-color:#0b7285">Your own Google Drive</span>
+      <span class="badge border m-1 p-2" style="color:#1F2933; font-size:13px; font-weight:500; border-color:#0b7285">Folder per record</span>
+      <span class="badge border m-1 p-2" style="color:#1F2933; font-size:13px; font-weight:500; border-color:#0b7285">Verified uploads</span>
+      <span class="badge border m-1 p-2" style="color:#1F2933; font-size:13px; font-weight:500; border-color:#0b7285">English and Arabic</span>
+    </div>
+  </div>
+
+  <div class="row mt-5">
+    <div class="col-md-4 mb-3">
+      <div class="p-3 h-100" style="border-top:4px solid #0b7285">
+        <p class="mb-1" style="color:#0b7285; font-size:28px; font-weight:700">1</p>
+        <h3 class="mb-2" style="color:#1F2933; font-size:18px; font-weight:600">Connect your Drive</h3>
+        <p class="mb-0" style="color:#52606D">Register your own Google Cloud app, paste the client ID and secret, click Connect. OAuth with PKCE; the credentials never leave your server.</p>
+      </div>
+    </div>
+    <div class="col-md-4 mb-3">
+      <div class="p-3 h-100" style="border-top:4px solid #0b7285">
+        <p class="mb-1" style="color:#0b7285; font-size:28px; font-weight:700">2</p>
+        <h3 class="mb-2" style="color:#1F2933; font-size:18px; font-weight:600">Choose the records</h3>
+        <p class="mb-0" style="color:#52606D">One rule: a model such as Sales Orders, an optional filter and a folder template like {model_label}/{record_name} ({id}).</p>
+      </div>
+    </div>
+    <div class="col-md-4 mb-3">
+      <div class="p-3 h-100" style="border-top:4px solid #0b7285">
+        <p class="mb-1" style="color:#0b7285; font-size:28px; font-weight:700">3</p>
+        <h3 class="mb-2" style="color:#1F2933; font-size:18px; font-weight:600">Files follow</h3>
+        <p class="mb-0" style="color:#52606D">New and changed attachments are uploaded by a background queue, checked (size and MD5) and logged. A renamed record renames its folder.</p>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="problems" class="mt-5 mb-3" style="color:#1F2933; font-size:24px; font-weight:600; border-bottom:3px solid #0b7285; padding-bottom:8px">The problem</h2>
+  <ul>
+    <li class="mb-2">Attachments fill the Odoo database and filestore, and they are hard to share with people who do not use Odoo.</li>
+    <li class="mb-2">Copying files to a shared drive by hand is slow, error-prone and never complete.</li>
+    <li class="mb-2">Sync tools that run with administrator rights show every user files they should not see.</li>
+  </ul>
+
+  <h2 id="features" class="mt-5 mb-3" style="color:#1F2933; font-size:24px; font-weight:600; border-bottom:3px solid #0b7285; padding-bottom:8px">Key features</h2>
+  <div class="row">
+    <div class="col-md-6 col-lg-4 mb-3">
+      <div class="border rounded p-3 h-100">
+        <h3 class="mb-2" style="color:#1F2933; font-size:17px; font-weight:600">Folder per record</h3>
+        <p class="mb-0" style="color:#52606D; font-size:15px">A template with {model_label}, {record_name}, {id}, {year}, {month}, {company}, {partner} or any text field; names cleaned for each provider.</p>
+      </div>
+    </div>
+    <div class="col-md-6 col-lg-4 mb-3">
+      <div class="border rounded p-3 h-100">
+        <h3 class="mb-2" style="color:#1F2933; font-size:17px; font-weight:600">Background queue</h3>
+        <p class="mb-0" style="color:#52606D; font-size:15px">Every 5 minutes (configurable), one job per file, retries with back-off honouring Retry-After, large files sent in resumable chunks.</p>
+      </div>
+    </div>
+    <div class="col-md-6 col-lg-4 mb-3">
+      <div class="border rounded p-3 h-100">
+        <h3 class="mb-2" style="color:#1F2933; font-size:17px; font-weight:600">Verified and idempotent</h3>
+        <p class="mb-0" style="color:#52606D; font-size:15px">Size and checksum compared after each upload; a retried job finds the file already sent instead of creating a duplicate.</p>
+      </div>
+    </div>
+    <div class="col-md-6 col-lg-4 mb-3">
+      <div class="border rounded p-3 h-100">
+        <h3 class="mb-2" style="color:#1F2933; font-size:17px; font-weight:600">Nothing lost</h3>
+        <p class="mb-0" style="color:#52606D; font-size:15px">When a file changed in Odoo and in the cloud since the last sync, both versions are kept and the conflict is logged.</p>
+      </div>
+    </div>
+    <div class="col-md-6 col-lg-4 mb-3">
+      <div class="border rounded p-3 h-100">
+        <h3 class="mb-2" style="color:#1F2933; font-size:17px; font-weight:600">Record panel</h3>
+        <p class="mb-0" style="color:#52606D; font-size:15px">&quot;Cloud folder&quot; in the form view menu opens the folder and lists the synced files with each user&#39;s own access rights.</p>
+      </div>
+    </div>
+    <div class="col-md-6 col-lg-4 mb-3">
+      <div class="border rounded p-3 h-100">
+        <h3 class="mb-2" style="color:#1F2933; font-size:17px; font-weight:600">Dashboard and log</h3>
+        <p class="mb-0" style="color:#52606D; font-size:15px">Accounts, files synced, queue, conflicts, recent failures with Retry, storage used, and an append-only log of every upload.</p>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="lite-limits" class="mt-5 mb-3" style="color:#1F2933; font-size:24px; font-weight:600; border-bottom:3px solid #0b7285; padding-bottom:8px">Lite edition limits</h2>
+  <div class="p-3 mb-3" style="border-left:4px solid #0b7285">
+    <p class="mb-2">This free edition is fully functional within the limits below. Please review them before installing.</p>
+    <ul class="mb-0">
+      <li class="mb-1">Google Drive only (My Drive and shared drives).</li>
+      <li class="mb-1">1 cloud account and 1 folder rule, so one model of your choice.</li>
+      <li class="mb-1">Odoo to cloud only, keeping a copy in Odoo.</li>
+      <li class="mb-1">Up to 200 files synced in total (a cumulative counter that never decreases). Further files wait in the queue as &quot;Needs Pro&quot;.</li>
+      <li class="mb-1">One company.</li>
+      <li class="mb-1">Files already synced stay available, settings stay editable and the account can always be removed. Pro options are shown locked.</li>
+    </ul>
+  </div>
+
+  <h2 id="screenshots" class="mt-5 mb-3" style="color:#1F2933; font-size:24px; font-weight:600; border-bottom:3px solid #0b7285; padding-bottom:8px">Screenshots</h2>
+  <div class="row mb-4">
+    <div class="col-12 text-center">
+      <img src="screenshots/CDL-S01.png" alt="Dashboard: accounts, files synced, queue, conflicts and the Lite allowance" class="img-fluid rounded border">
+      <p class="mt-2" style="color:#52606D; font-size:13px">Dashboard: accounts, files synced, queue, conflicts and the Lite allowance</p>
+    </div>
+  </div>
+  <div class="row mb-4">
+    <div class="col-12 text-center">
+      <img src="screenshots/CDL-S02.png" alt="Cloud folder panel on a sales order, with the user&#39;s own access rights" class="img-fluid rounded border">
+      <p class="mt-2" style="color:#52606D; font-size:13px">Cloud folder panel on a sales order, with the user&#39;s own access rights</p>
+    </div>
+  </div>
+  <div class="row mb-4">
+    <div class="col-12 text-center">
+      <img src="screenshots/CDL-S03.png" alt="A folder rule: model, filter and folder template with a live example" class="img-fluid rounded border">
+      <p class="mt-2" style="color:#52606D; font-size:13px">A folder rule: model, filter and folder template with a live example</p>
+    </div>
+  </div>
+  <div class="row mb-4">
+    <div class="col-12 text-center">
+      <img src="screenshots/CDL-S04.png" alt="The account form with step-by-step setup help" class="img-fluid rounded border">
+      <p class="mt-2" style="color:#52606D; font-size:13px">The account form with step-by-step setup help</p>
+    </div>
+  </div>
+  <div class="row mb-4">
+    <div class="col-12 text-center">
+      <img src="screenshots/CDL-S05.png" alt="The dashboard in Arabic, right to left" class="img-fluid rounded border">
+      <p class="mt-2" style="color:#52606D; font-size:13px">The dashboard in Arabic, right to left</p>
+    </div>
+  </div>
+  <div class="row mb-4">
+    <div class="col-12 text-center">
+      <img src="screenshots/CDL-S06.png" alt="Lite vs Pro page with figures from your own sync" class="img-fluid rounded border">
+      <p class="mt-2" style="color:#52606D; font-size:13px">Lite vs Pro page with figures from your own sync</p>
+    </div>
+  </div>
+
+  <h2 id="how-it-works" class="mt-5 mb-3" style="color:#1F2933; font-size:24px; font-weight:600; border-bottom:3px solid #0b7285; padding-bottom:8px">How it works</h2>
+  <ol>
+    <li class="mb-2">Create an OAuth client (&quot;Web application&quot;) in your Google Cloud project and enable the Google Drive API.</li>
+    <li class="mb-2">In Cloud Documents &gt; Configuration &gt; Cloud accounts, enter the client ID and secret, copy the redirect URI into Google, then click Connect.</li>
+    <li class="mb-2">Create a folder rule for the model whose files you want in the cloud.</li>
+    <li class="mb-2">Add attachments to those records: the queue sends them within minutes. Follow the dashboard, the queue and the log.</li>
+  </ol>
+
+  <h2 id="security" class="mt-5 mb-3" style="color:#1F2933; font-size:24px; font-weight:600; border-bottom:3px solid #0b7285; padding-bottom:8px">Security and privacy</h2>
+  <ul>
+    <li class="mb-2">Credentials (client secrets, refresh and access tokens, S3 secret keys) are stored on your server in a table that no user can read: they are never shown again, never sent to the browser, never exported and never written to the log or to error messages.</li>
+    <li class="mb-2">OAuth 2.0 with PKCE; the state parameter is random, stored on the server, bound to the user who started the connection, single use and valid for 10 minutes.</li>
+    <li class="mb-2">Uploads run in a background queue, never inside a user request. The queue uses the account credentials only to transport files; what each user sees (folder link, file list) is computed with their own access rights.</li>
+    <li class="mb-2">Rule filters are literal lists (no Python evaluation), checked field by field against what the rule author may read.</li>
+    <li class="mb-2">Every outcome is written to an append-only log that no user can change or delete. No file content and no token is ever logged.</li>
+    <li class="mb-2">Elaf Development runs no server: your files go directly from your Odoo server to your own cloud account.</li>
+  </ul>
+
+  <h2 id="editions" class="mt-5 mb-3" style="color:#1F2933; font-size:24px; font-weight:600; border-bottom:3px solid #0b7285; padding-bottom:8px">Lite and Pro editions</h2>
+  <div class="table-responsive">
+    <table class="table table-bordered table-sm">
+      <thead>
+        <tr>
+          <th scope="col">Capability</th>
+          <th scope="col" class="text-center">Lite (free)</th>
+          <th scope="col" class="text-center">Pro</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Google Drive (My Drive and shared drives)</td><td class="text-center">&#10003;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Folder per record from a template; new, changed and renamed attachments sent automatically</td><td class="text-center">&#10003;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Queue with retries and back-off, verified uploads, append-only log</td><td class="text-center">&#10003;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Both versions kept when a file changed in Odoo and in the cloud</td><td class="text-center">&#10003;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Record panel with each user&#39;s own rights, dashboard, Arabic</td><td class="text-center">&#10003;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Cloud accounts</td><td class="text-center">1</td><td class="text-center">No cap</td></tr>
+        <tr><td>Folder rules</td><td class="text-center">1 (one model)</td><td class="text-center">No cap</td></tr>
+        <tr><td>Files synced in total</td><td class="text-center">Up to 200</td><td class="text-center">No cap</td></tr>
+        <tr><td>Companies</td><td class="text-center">One</td><td class="text-center">Multi-company</td></tr>
+        <tr><td>Microsoft OneDrive and SharePoint document libraries</td><td class="text-center">&#8212;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Dropbox</td><td class="text-center">&#8212;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Amazon S3, Wasabi, MinIO, Backblaze B2, DigitalOcean Spaces</td><td class="text-center">&#8212;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Two-way sync: files added, renamed or deleted in the cloud</td><td class="text-center">&#8212;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Cloud-only storage after a verified upload (frees database and filestore)</td><td class="text-center">&#8212;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Folders of archived and deleted records: move or delete</td><td class="text-center">&#8212;</td><td class="text-center">&#10003;</td></tr>
+        <tr><td>Conflict list, Sync now per record and per rule, initial sync with a dry run</td><td class="text-center">&#8212;</td><td class="text-center">&#10003;</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="color:#52606D">The Pro edition (Cloud Documents) installs on top of this module and keeps the account, rules, synced files and log; files waiting for Pro are sent.</p>
+
+  <h2 id="support" class="mt-5 mb-3" style="color:#1F2933; font-size:24px; font-weight:600; border-bottom:3px solid #0b7285; padding-bottom:8px">Support</h2>
+  <p>Questions and bug reports: <a href="mailto:info@elaf-development.com">info@elaf-development.com</a>. Odoo 14.0 Community and Enterprise.</p>
+</section>

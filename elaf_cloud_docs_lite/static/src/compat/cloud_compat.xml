@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Odoo 14: dialogs of Cloud Documents (15: web.Dialog rendered by the dialog service). The body and
+     footer templates of a dialog class are rendered with a dynamic t-call, as in Odoo 15, inside
+     Odoo 14's OWL dialog (a portal in body). One root node per template. -->
+<templates xml:space="preserve">
+    <t t-name="elaf_cloud_docs_lite.Dialog" owl="1">
+        <ElafCloudOwlDialog title="title" size="owlSize" contentClass="owlContentClass" t-on-dialog-closed="close">
+            <t t-call="{{ constructor.bodyTemplate }}"/>
+            <t t-set-slot="buttons">
+                <t t-call="{{ constructor.footerTemplate }}"/>
+            </t>
+        </ElafCloudOwlDialog>
+    </t>
+
+    <t t-name="elaf_cloud_docs_lite.DialogBodyEmpty" owl="1">
+        <div/>
+    </t>
+
+    <t t-name="elaf_cloud_docs_lite.DialogFooterDefault" owl="1">
+        <button class="btn btn-primary" t-on-click="close">Ok</button>
+    </t>
+</templates>
