@@ -1,0 +1,15 @@
+id,name,model_id,group_id/id,operation,domain
+access_elaf_cloud_account_manager,elaf.cloud.account manager,elaf.cloud.account,elaf_cloud_docs_lite.group_cloud_manager,r,
+access_elaf_cloud_account_system,elaf.cloud.account system,elaf.cloud.account,base.group_system,crud,
+rule_cloud_account_company,Cloud account: multi-company,elaf.cloud.account,,crud,"[('company_id', 'in', company_ids)]"
+access_elaf_cloud_rule_manager,elaf.cloud.rule manager,elaf.cloud.rule,elaf_cloud_docs_lite.group_cloud_manager,crud,
+rule_cloud_rule_company,Cloud rule: multi-company,elaf.cloud.rule,,crud,"['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]"
+access_elaf_cloud_file_manager,elaf.cloud.file manager,elaf.cloud.file,elaf_cloud_docs_lite.group_cloud_manager,r,
+rule_cloud_file_company,Cloud file: multi-company,elaf.cloud.file,,crud,"['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]"
+access_elaf_cloud_folder_manager,elaf.cloud.folder manager,elaf.cloud.folder,elaf_cloud_docs_lite.group_cloud_manager,r,
+rule_cloud_folder_company,Cloud folder: multi-company,elaf.cloud.folder,,crud,"['|', ('company_id', '=', False), ('company_id', 'in', company_ids)]"
+access_elaf_cloud_job_manager,elaf.cloud.job manager,elaf.cloud.job,elaf_cloud_docs_lite.group_cloud_manager,r,
+rule_cloud_job_company,Cloud job: multi-company,elaf.cloud.job,,crud,"[('company_id', 'in', company_ids)]"
+access_elaf_cloud_log_manager,elaf.cloud.log manager,elaf.cloud.log,elaf_cloud_docs_lite.group_cloud_manager,r,
+rule_cloud_log_company,Cloud log: multi-company,elaf.cloud.log,,crud,"[('company_id', 'in', company_ids)]"
+access_elaf_cloud_usage_user,elaf.cloud.usage user,elaf.cloud.usage,elaf_cloud_docs_lite.group_cloud_user,r,

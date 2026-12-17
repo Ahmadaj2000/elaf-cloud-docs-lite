@@ -1,0 +1,117 @@
+import { Component, onWillStart, proxy, useProps } from "@odoo/owl";
+import { _t } from "@web/core/l10n/translation";
+import { Dialog } from "@web/core/dialog/dialog";
+import { deserializeDateTime } from "@web/core/l10n/dates";
+import { DropdownItem } from "@web/core/dropdown/dropdown_item";
+import { registry } from "@web/core/registry";
+import { user } from "@web/core/user";
+import { useService } from "@web/core/utils/hooks";
+import { formatBytes } from "../dashboard/cloud_dashboard";
+
+// Is there an active folder rule for this model? Cached one minute per model (a rule created or
+// removed in the same browser tab shows up without a reload).
+const RULE_CACHE_MS = 60000;
+const ruleCache = new Map();
+
+async function hasCloudRule(orm, resModel) {
+    const cached = ruleCache.get(resModel);
+    if (!cached || Date.now() - cached.at > RULE_CACHE_MS) {
+        const promise = orm.call("elaf.cloud.dashboard", "has_cloud_rule", [resModel]).catch(() => false);
+        ruleCache.set(resModel, { promise, at: Date.now() });
+        return promise;
+    }
+    return cached.promise;
+}
+
+export class ElafCloudPanelDialog extends Component {
+    static template = "elaf_cloud_docs_lite.PanelDialog";
+    static components = { Dialog };
+    props = useProps(["resModel", "resId", "close"]);
+
+    setup() {
+        this.orm = useService("orm");
+        this.notification = useService("notification");
+        this.state = proxy({ loading: true, error: null, data: null, busy: false });
+        this.formatBytes = formatBytes;
+        this.loadSeq = 0;
+        onWillStart(() => this.load());
+    }
+
+    async load() {
+        const seq = ++this.loadSeq;
+        this.state.loading = true;
+        this.state.error = null;
+        try {
+            const data = await this.orm.call("elaf.cloud.dashboard", "get_record_panel", [this.props.resModel, this.props.resId]);
+            if (seq === this.loadSeq) {
+                this.state.data = data;
+            }
+        } catch (e) {
+            if (seq === this.loadSeq) {
+                this.state.error = (e && e.data && e.data.message) || (e && e.message) || String(e);
+            }
+        } finally {
+            if (seq === this.loadSeq) {
+                this.state.loading = false;
+            }
+        }
+    }
+
+    /** Server UTC datetime -> the user's time zone, Western digits. */
+    localDate(value) {
+        if (!value) {
+            return "";
+        }
+        return deserializeDateTime(value).setLocale("en").toFormat("yyyy-MM-dd HH:mm");
+    }
+
+    tone(state) {
+        return { synced: "ok", cloud_only: "ok", error: "bad", needs_pro: "warn", pending: "warn", not_synced: "" }[state] || "";
+    }
+
+    async syncNow() {
+        if (this.state.busy) {
+            return;
+        }
+        this.state.busy = true;
+        try {
+            await this.orm.call("elaf.cloud.dashboard", "sync_record", [this.props.resModel, this.props.resId]);
+            this.notification.add(_t("The files of this record are queued and will be sent in a moment."), { type: "success" });
+            await this.load();
+        } finally {
+            this.state.busy = false;
+        }
+    }
+}
+
+export class ElafCloudPanelItem extends Component {
+    static template = "elaf_cloud_docs_lite.PanelItem";
+    static components = { DropdownItem };
+
+    setup() {
+        this.dialog = useService("dialog");
+    }
+
+    open() {
+        const root = this.env.model.root;
+        this.dialog.add(ElafCloudPanelDialog, { resModel: root.resModel, resId: root.resId });
+    }
+}
+
+registry.category("cogMenu").add(
+    "elaf-cloud-panel",
+    {
+        Component: ElafCloudPanelItem,
+        groupNumber: 20,
+        isDisplayed: async (env) => {
+            if (env.config.viewType !== "form" || !env.model || !env.model.root || !env.model.root.resId) {
+                return false;
+            }
+            if (!(await user.hasGroup("elaf_cloud_docs_lite.group_cloud_user"))) {
+                return false;
+            }
+            return hasCloudRule(env.services.orm, env.model.root.resModel);
+        },
+    },
+    { sequence: 60 }
+);

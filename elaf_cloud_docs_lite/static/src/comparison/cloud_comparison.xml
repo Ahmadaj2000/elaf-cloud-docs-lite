@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="elaf_cloud_docs_lite.Comparison">
+        <div class="o_elaf_cloud_dashboard o_action">
+            <div class="o_elaf_cloud_header">
+                <div>
+                    <h1>
+                        Cloud Documents editions
+                        <t t-if="this.state.data">
+                            <span t-if="this.state.data.usage.is_pro" class="o_elaf_cloud_badge">Pro Edition installed</span>
+                            <span t-else="" class="o_elaf_cloud_badge lite">Lite Edition</span>
+                        </t>
+                    </h1>
+                    <p class="o_elaf_cloud_subtitle">What each edition includes, and what your cloud sync does today.</p>
+                </div>
+                <div class="o_elaf_cloud_filters">
+                    <button class="btn btn-sm btn-secondary" t-on-click="() => this.openDashboard()">Back to the dashboard</button>
+                </div>
+            </div>
+
+            <div t-if="this.state.loading and !this.state.data" class="o_elaf_cloud_state">
+                <i class="oi oi-spin oi-2x mb-2" data-icon="autorenew" aria-hidden="true"/>
+                <div class="o_elaf_cloud_state_title">Loading…</div>
+            </div>
+            <div t-elif="this.state.error" class="o_elaf_cloud_state error">
+                <div class="o_elaf_cloud_state_title">This page could not be loaded</div>
+                <p t-out="this.state.error"/>
+                <button class="btn btn-secondary btn-sm" t-on-click="() => this.load()">Try again</button>
+            </div>
+            <t t-elif="this.state.data">
+                <t t-set="d" t-value="this.state.data"/>
+                <div class="o_elaf_cloud_grid">
+                    <div class="o_elaf_cloud_card">
+                        <h2>Your cloud sync today (real data)</h2>
+                        <div class="o_elaf_cloud_value_grid">
+                            <div class="o_elaf_cloud_value"><strong t-out="this.formatInt(d.value.files)"/><span>Files in the cloud</span></div>
+                            <div class="o_elaf_cloud_value"><strong t-out="this.formatInt(d.value.records)"/><span>Records with a cloud folder</span></div>
+                            <div class="o_elaf_cloud_value"><strong t-out="this.formatBytes(d.value.size)"/><span>Stored in the cloud</span></div>
+                            <div class="o_elaf_cloud_value"><strong t-out="this.formatInt(d.value.needs_pro)"/><span>Files waiting for Pro</span></div>
+                        </div>
+                        <p class="mt-3 mb-0" t-if="!d.usage.is_pro">
+                            Add OneDrive/SharePoint, Dropbox and S3, unlimited files, two-way sync, cloud-only storage that frees
+                            your database, folder lifecycle and a bulk initial sync with the Pro edition.
+                        </p>
+                    </div>
+                    <div class="o_elaf_cloud_card" t-if="!d.usage.is_pro">
+                        <h2>Lite edition limits</h2>
+                        <ul class="mb-2">
+                            <li t-foreach="d.limits" t-as="limit" t-key="limit_index" t-out="limit"/>
+                        </ul>
+                        <div t-if="d.usage.caps_enabled">
+                            <div class="fw-bold" t-out="this.labels.filesOf(d.usage)"/>
+                            <div class="fw-bold" t-out="this.labels.rulesOf(d.usage)"/>
+                            <div t-attf-class="o_elaf_cloud_progress {{ d.usage.tone }}" role="progressbar"
+                                 t-att-aria-valuenow="d.usage.pct" aria-valuemin="0" aria-valuemax="100">
+                                <div t-attf-style="width: {{ d.usage.pct }}%"/>
+                            </div>
+                        </div>
+                        <h2 class="mt-3">How upgrading works</h2>
+                        <p>Install the Pro module (Cloud Documents) on this database. Your account, rules, synced files and
+                           log are kept exactly as they are, every Lite limit is removed and the files waiting for Pro are sent.</p>
+                        <a class="btn btn-primary" t-att-href="d.pro_url" target="_blank" rel="noopener noreferrer">Discover Pro</a>
+                        <p class="text-muted small mt-2 mb-0">Questions: <a t-attf-href="mailto:{{ d.support_email }}" t-out="d.support_email"/></p>
+                    </div>
+                    <div class="o_elaf_cloud_card" t-else="">
+                        <h2>Pro edition installed</h2>
+                        <p>All limits are removed. Your Lite account, rules and synced files were kept.</p>
+                        <p class="text-muted small mb-0">Support: <a t-attf-href="mailto:{{ d.support_email }}" t-out="d.support_email"/></p>
+                    </div>
+                </div>
+                <div class="o_elaf_cloud_card mt-3">
+                    <h2>Feature comparison</h2>
+                    <div class="o_elaf_cloud_table_wrap">
+                        <table class="o_elaf_cloud_table">
+                            <thead><tr><th>Capability</th><th>Lite</th><th>Pro</th></tr></thead>
+                            <tbody>
+                                <tr t-foreach="d.features" t-as="f" t-key="f_index">
+                                    <td>
+                                        <t t-out="f.label"/>
+                                        <span t-if="f.lite === false and !d.usage.is_pro" class="o_elaf_cloud_lock"><i class="oi" data-icon="lock" aria-hidden="true"/> Pro</span>
+                                    </td>
+                                    <td>
+                                        <t t-if="this.isBool(f.lite)">
+                                            <span t-if="f.lite" class="o_elaf_cloud_check" aria-label="Included">✓</span>
+                                            <span t-else="" class="o_elaf_cloud_dash" aria-label="Not included">—</span>
+                                        </t>
+                                        <t t-else="" t-out="f.lite"/>
+                                    </td>
+                                    <td>
+                                        <t t-if="this.isBool(f.pro)">
+                                            <span t-if="f.pro" class="o_elaf_cloud_check" aria-label="Included">✓</span>
+                                            <span t-else="" class="o_elaf_cloud_dash" aria-label="Not included">—</span>
+                                        </t>
+                                        <t t-else="" t-out="f.pro"/>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </t>
+        </div>
+    </t>
+</templates>

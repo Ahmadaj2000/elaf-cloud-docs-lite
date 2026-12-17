@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="elaf_cloud_docs_lite.Dashboard">
+        <div class="o_elaf_cloud_dashboard o_action">
+            <div class="o_elaf_cloud_header">
+                <div>
+                    <h1>
+                        Cloud Documents
+                        <t t-if="this.state.data">
+                            <span t-if="this.state.data.is_pro" class="o_elaf_cloud_badge">Pro Edition</span>
+                            <span t-else="" class="o_elaf_cloud_badge lite">Lite Edition</span>
+                        </t>
+                    </h1>
+                    <p class="o_elaf_cloud_subtitle">Attachments of your records, stored in your own cloud. Every upload is queued, verified and logged.</p>
+                </div>
+                <div class="o_elaf_cloud_filters">
+                    <button class="btn btn-sm btn-secondary" t-on-click="() => this.load()" t-att-disabled="this.state.loading">
+                        <i class="oi me-1" data-icon="refresh" aria-hidden="true"/>Refresh
+                    </button>
+                    <button class="btn btn-sm btn-primary" t-on-click="() => this.runNow()" t-att-disabled="this.state.busy"
+                            t-if="this.state.data and this.state.data.kpis.pending">
+                        <i class="oi me-1" data-icon="play_arrow" aria-hidden="true"/>Run the queue now
+                    </button>
+                </div>
+            </div>
+
+            <div t-if="this.state.loading and !this.state.data" class="o_elaf_cloud_state">
+                <i class="oi oi-spin oi-2x mb-2" data-icon="autorenew" aria-hidden="true"/>
+                <div class="o_elaf_cloud_state_title">Loading…</div>
+            </div>
+            <div t-elif="this.state.error" class="o_elaf_cloud_state error">
+                <div class="o_elaf_cloud_state_title">The dashboard could not be loaded</div>
+                <p t-out="this.state.error"/>
+                <button class="btn btn-secondary btn-sm" t-on-click="() => this.load()">Try again</button>
+            </div>
+            <t t-elif="this.state.data">
+                <t t-set="d" t-value="this.state.data"/>
+                <div t-if="d.milestone" t-attf-class="o_elaf_cloud_banner {{ d.milestone === 'exhausted' ? 'bad' : (d.milestone === 'warn' ? 'warn' : '') }}" role="status">
+                    <span t-out="this.milestoneText"/>
+                    <button class="btn btn-sm btn-link" t-on-click="() => this.openComparison()">Lite vs Pro</button>
+                </div>
+
+                <div t-if="!d.accounts.length" class="o_elaf_cloud_card o_elaf_cloud_state">
+                    <div class="o_elaf_cloud_state_title">No cloud account yet</div>
+                    <p>Connect your Google Drive with your own Google Cloud app registration, then create a folder rule.</p>
+                    <button class="btn btn-primary btn-sm" t-on-click="() => this.openAccounts()">Cloud accounts</button>
+                </div>
+
+                <div class="o_elaf_cloud_kpis">
+                    <div class="o_elaf_cloud_kpi o_elaf_cloud_clickable" t-attf-class="{{ d.kpis.accounts_error ? 'is-bad' : (d.kpis.accounts_connected ? 'is-ok' : '') }}"
+                         role="button" tabindex="0" t-on-click="() => this.open('accounts')" t-on-keydown="(ev) => this.onKpiKey(ev, 'accounts')">
+                        <div class="o_elaf_cloud_kpi_label">Accounts</div>
+                        <div class="o_elaf_cloud_kpi_value"><t t-out="this.formatInt(d.kpis.accounts_connected)"/> / <t t-out="this.formatInt(d.kpis.accounts)"/></div>
+                        <div class="o_elaf_cloud_kpi_hint">
+                            <t t-out="this.labels.accountsHint(d.kpis)"/>
+                        </div>
+                    </div>
+                    <div class="o_elaf_cloud_kpi o_elaf_cloud_clickable" role="button" tabindex="0"
+                         t-on-click="() => this.open('files_30d')" t-on-keydown="(ev) => this.onKpiKey(ev, 'files_30d')">
+                        <div class="o_elaf_cloud_kpi_label">Files synced (30 days)</div>
+                        <div class="o_elaf_cloud_kpi_value" t-out="this.formatInt(d.kpis.files_30d)"/>
+                        <div class="o_elaf_cloud_kpi_hint" t-out="this.labels.inTotal(d.kpis.files_total)"/>
+                    </div>
+                    <div class="o_elaf_cloud_kpi o_elaf_cloud_clickable" t-attf-class="{{ d.kpis.failed ? 'is-bad' : '' }}" role="button" tabindex="0"
+                         t-on-click="() => this.open(d.kpis.failed ? 'failed' : 'pending')" t-on-keydown="(ev) => this.onKpiKey(ev, d.kpis.failed ? 'failed' : 'pending')">
+                        <div class="o_elaf_cloud_kpi_label">Queue</div>
+                        <div class="o_elaf_cloud_kpi_value" t-out="this.labels.pending(d.kpis.pending)"/>
+                        <div class="o_elaf_cloud_kpi_hint" t-out="this.labels.queueHint(d.kpis)"/>
+                    </div>
+                    <div class="o_elaf_cloud_kpi o_elaf_cloud_clickable" role="button" tabindex="0"
+                         t-on-click="() => this.open('cloud_only')" t-on-keydown="(ev) => this.onKpiKey(ev, 'cloud_only')">
+                        <div class="o_elaf_cloud_kpi_label">Space saved in Odoo</div>
+                        <div class="o_elaf_cloud_kpi_value" t-out="this.formatBytes(d.kpis.space_saved)"/>
+                        <div class="o_elaf_cloud_kpi_hint">
+                            <t t-if="d.is_pro" t-out="this.labels.cloudOnly(d.kpis.cloud_only)"/>
+                            <t t-else="">Cloud-only storage <span class="o_elaf_cloud_lock"><i class="oi" data-icon="lock" aria-hidden="true"/> Pro</span></t>
+                        </div>
+                    </div>
+                    <div class="o_elaf_cloud_kpi o_elaf_cloud_clickable" t-attf-class="{{ d.kpis.conflicts ? 'is-warn' : '' }}" role="button" tabindex="0"
+                         t-on-click="() => this.open('conflicts')" t-on-keydown="(ev) => this.onKpiKey(ev, 'conflicts')">
+                        <div class="o_elaf_cloud_kpi_label">Conflicts</div>
+                        <div class="o_elaf_cloud_kpi_value" t-out="this.formatInt(d.kpis.conflicts)"/>
+                        <div class="o_elaf_cloud_kpi_hint">both versions kept</div>
+                    </div>
+                </div>
+
+                <div class="o_elaf_cloud_grid">
+                    <div class="o_elaf_cloud_card" t-if="!d.is_pro">
+                        <h2>Lite allowance</h2>
+                        <t t-if="d.usage.caps_enabled">
+                            <div class="fw-bold" t-out="this.labels.filesOf(d.usage)"/>
+                            <div t-attf-class="o_elaf_cloud_progress {{ d.usage.tone }}" role="progressbar"
+                                 t-att-aria-valuenow="d.usage.pct" aria-valuemin="0" aria-valuemax="100">
+                                <div t-attf-style="width: {{ d.usage.pct }}%"/>
+                            </div>
+                            <div class="text-muted small" t-out="this.labels.filesLeft(d.usage.files_left)"/>
+                        </t>
+                        <div class="mt-2" t-out="this.labels.rulesOf(d.usage)"/>
+                        <div t-out="this.labels.accountsOf(d.usage)"/>
+                        <div class="mt-2" t-if="d.usage.needs_pro">
+                            <span class="o_elaf_cloud_pill warn" t-out="this.labels.waitingForPro(d.usage.needs_pro)"/>
+                        </div>
+                        <button class="btn btn-sm btn-link px-0 mt-2" t-on-click="() => this.openComparison()">Lite vs Pro</button>
+                    </div>
+
+                    <div class="o_elaf_cloud_card" t-if="d.accounts.length">
+                        <h2>Accounts</h2>
+                        <div class="o_elaf_cloud_table_wrap">
+                            <table class="o_elaf_cloud_table">
+                                <thead><tr><th>Account</th><th>Status</th><th class="num">Pending</th><th class="num">Failed</th><th>Storage used</th></tr></thead>
+                                <tbody>
+                                    <tr t-foreach="d.accounts" t-as="acc" t-key="acc.id" class="o_elaf_cloud_clickable"
+                                        t-on-click="() => this.openRecord('elaf.cloud.account', acc.id)">
+                                        <td><strong t-out="acc.name"/><div class="text-muted small"><t t-out="acc.provider"/><t t-if="acc.connected_as"> · <t t-out="acc.connected_as"/></t></div></td>
+                                        <td>
+                                            <span t-attf-class="o_elaf_cloud_pill {{ this.accountTone(acc.state) }}" t-out="acc.state_label"/>
+                                            <div t-if="acc.last_error" class="text-danger small" t-out="acc.last_error"/>
+                                        </td>
+                                        <td class="num" t-out="this.formatInt(acc.pending)"/>
+                                        <td class="num" t-out="this.formatInt(acc.failed)"/>
+                                        <td>
+                                            <t t-if="acc.quota_total">
+                                                <t t-out="this.formatBytes(acc.quota_used)"/> / <t t-out="this.formatBytes(acc.quota_total)"/>
+                                                <div class="o_elaf_cloud_progress"><div t-attf-style="width: {{ this.quotaPct(acc) }}%"/></div>
+                                            </t>
+                                            <t t-elif="acc.quota_used"><t t-out="this.formatBytes(acc.quota_used)"/></t>
+                                            <span t-else="" class="text-muted">—</span>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="o_elaf_cloud_card">
+                        <h2>Recent failures</h2>
+                        <div t-if="!d.failures.length" class="text-muted">No failed job. Transient errors are retried automatically with back-off.</div>
+                        <div t-else="" class="o_elaf_cloud_table_wrap">
+                            <table class="o_elaf_cloud_table">
+                                <thead><tr><th>File or folder</th><th>Error</th><th/></tr></thead>
+                                <tbody>
+                                    <tr t-foreach="d.failures" t-as="job" t-key="job.id">
+                                        <td><strong t-out="job.name"/><div class="text-muted small"><t t-out="job.action"/><t t-if="job.record"> · <t t-out="job.record"/></t></div></td>
+                                        <td class="small" t-out="job.error"/>
+                                        <td class="text-end"><button class="btn btn-sm btn-secondary" t-att-disabled="this.state.busy" t-on-click="() => this.retry(job.id)">Retry</button></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="o_elaf_cloud_card">
+                        <h2>Folder rules</h2>
+                        <div t-if="!d.rules.length" class="text-muted">
+                            No rule yet. <button class="btn btn-sm btn-link px-0" t-on-click="() => this.openRules()">Create a folder rule</button>
+                        </div>
+                        <div t-else="" class="o_elaf_cloud_table_wrap">
+                            <table class="o_elaf_cloud_table">
+                                <thead><tr><th>Rule</th><th class="num">Files</th><th class="num">Pending</th><th class="num">Failed</th></tr></thead>
+                                <tbody>
+                                    <tr t-foreach="d.rules" t-as="rule" t-key="rule.id" class="o_elaf_cloud_clickable"
+                                        t-on-click="() => this.openRecord('elaf.cloud.rule', rule.id)">
+                                        <td><strong t-out="rule.name"/><span t-if="!rule.active" class="o_elaf_cloud_pill ms-1">Archived</span>
+                                            <div class="text-muted small"><t t-out="rule.model"/> → <t t-out="rule.account"/> · <t t-out="rule.direction"/> · <t t-out="rule.storage"/></div></td>
+                                        <td class="num" t-out="this.formatInt(rule.files)"/>
+                                        <td class="num" t-out="this.formatInt(rule.pending)"/>
+                                        <td class="num" t-out="this.formatInt(rule.failed)"/>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="o_elaf_cloud_card" t-if="d.locked.length">
+                        <h2>Pro edition</h2>
+                        <ul class="o_elaf_cloud_locked_list">
+                            <li t-foreach="d.locked" t-as="label" t-key="label_index"><t t-out="label"/> <span class="o_elaf_cloud_lock"><i class="oi" data-icon="lock" aria-hidden="true"/> Pro</span></li>
+                        </ul>
+                        <button class="btn btn-sm btn-link px-0 mt-2" t-on-click="() => this.openComparison()">Lite vs Pro</button>
+                    </div>
+                </div>
+                <p class="text-muted small mt-3 mb-0">
+                    <button class="btn btn-sm btn-link px-0" t-on-click="() => this.open('log')">Open the log</button>
+                </p>
+            </t>
+        </div>
+    </t>
+</templates>

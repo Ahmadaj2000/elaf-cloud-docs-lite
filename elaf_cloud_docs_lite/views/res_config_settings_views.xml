@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_elaf_cloud" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.elaf.cloud</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="61"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="Cloud Documents" string="Cloud Documents" name="elaf_cloud_docs_lite"
+                     groups="base.group_system">
+                    <block title="Sync queue" name="elaf_cloud_queue">
+                        <setting id="elaf_cloud_interval" help="How often the queue sends new and changed attachments. Uploads never run inside a user's request.">
+                            <field name="elaf_cloud_interval"/>
+                        </setting>
+                        <setting id="elaf_cloud_batch" help="Upper bound of jobs handled per account and run (1 to 500).">
+                            <field name="elaf_cloud_batch"/>
+                        </setting>
+                    </block>
+                    <block title="Connections" name="elaf_cloud_connections">
+                        <setting id="elaf_cloud_redirect" help="Paste this address as the redirect URI of your own app registration (Google Cloud project).">
+                            <field name="elaf_cloud_redirect_uri" widget="CopyClipboardChar"/>
+                            <div class="mt8">
+                                <button name="%(elaf_cloud_docs_lite.action_cloud_account)d" type="action"
+                                        string="Cloud accounts" class="btn-link" icon="east"/>
+                            </div>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="action_cloud_settings" model="ir.actions.act_window">
+        <field name="name">Settings</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="target">current</field>
+        <field name="context">{'module': 'elaf_cloud_docs_lite', 'bin_size': False}</field>
+    </record>
+</odoo>

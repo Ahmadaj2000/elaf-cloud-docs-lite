@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_cloud_account_list" model="ir.ui.view">
+        <field name="name">elaf.cloud.account.list</field>
+        <field name="model">elaf.cloud.account</field>
+        <field name="arch" type="xml">
+            <list string="Cloud accounts">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="provider"/>
+                <field name="company_id" groups="base.group_multi_company"/>
+                <field name="connected_as"/>
+                <field name="state" widget="badge" decoration-success="state == 'connected'"
+                       decoration-danger="state == 'error'" decoration-info="state == 'demo'"/>
+                <field name="last_sync"/>
+                <field name="job_pending_count" string="Pending"/>
+                <field name="job_failed_count" string="Failed"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_cloud_account_form" model="ir.ui.view">
+        <field name="name">elaf.cloud.account.form</field>
+        <field name="model">elaf.cloud.account</field>
+        <field name="arch" type="xml">
+            <form string="Cloud account">
+                <header>
+                    <button name="action_oauth_connect" type="object" string="Connect" class="btn-primary"
+                            invisible="provider == 's3' or state in ('connected', 'demo')" groups="base.group_system"/>
+                    <button name="action_oauth_connect" type="object" string="Connect again"
+                            invisible="provider == 's3' or state != 'connected'" groups="base.group_system"/>
+                    <button name="action_test_connection" type="object" string="Test connection"
+                            invisible="state == 'demo'" groups="base.group_system"/>
+                    <button name="action_disconnect" type="object" string="Disconnect"
+                            invisible="state != 'connected'" groups="base.group_system"
+                            confirm="Remove the stored authorisation? Synced files stay in the cloud."/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,connected"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_open_files" type="object" class="oe_stat_button" icon="content_copy">
+                            <field name="file_count" widget="statinfo" string="Files"/>
+                        </button>
+                        <button name="action_open_jobs" type="object" class="oe_stat_button" icon="checklist">
+                            <field name="job_pending_count" widget="statinfo" string="Pending"/>
+                        </button>
+                    </div>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <div class="alert alert-danger" role="alert" invisible="state != 'error' or not last_error">
+                        <field name="last_error" readonly="1"/>
+                    </div>
+                    <div class="alert alert-info" role="status" invisible="state != 'demo'">
+                        This is a demo account created by the demo data: it has no real connection, and its queued
+                        jobs are not processed. Create a real account to try the sync.
+                    </div>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="e.g. Company Google Drive"/></h1>
+                    </div>
+                    <group>
+                        <group string="Storage">
+                            <field name="active" invisible="1"/>
+                            <field name="edition_is_pro" invisible="1"/>
+                            <field name="provider" readonly="not edition_is_pro"/>
+                            <div colspan="2" class="text-muted small" invisible="edition_is_pro">
+                                Lite edition: Google Drive. OneDrive/SharePoint, Dropbox and S3 are part of the Pro edition.
+                            </div>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                            <field name="root_path"/>
+                            <field name="root_folder_id"/>
+                            <field name="drive_id"/>
+                        </group>
+                        <group string="Connection">
+                            <field name="connected_as"/>
+                            <field name="secret_state"/>
+                            <field name="last_sync"/>
+                            <field name="quota_used" invisible="not quota_checked_at" widget="integer"/>
+                            <field name="quota_total" invisible="not quota_checked_at" widget="integer"/>
+                            <field name="quota_checked_at" invisible="1"/>
+                        </group>
+                    </group>
+                    <group string="Your own app registration" name="credentials" invisible="provider == 's3'"
+                           groups="base.group_system">
+                        <field name="client_id"/>
+                        <field name="client_secret_input" password="True"
+                               placeholder="Paste a client secret to set or replace it"/>
+                        <field name="redirect_uri" widget="CopyClipboardChar"/>
+                    </group>
+                    <notebook>
+                        <page string="Setup help" name="help">
+                            <div invisible="provider != 'gdrive'">
+                                <h3>Google Drive: connect with your own Google Cloud project</h3>
+                                <ol>
+                                    <li>Open console.cloud.google.com, create (or choose) a project and enable the "Google Drive API".</li>
+                                    <li>Configure the OAuth consent screen. Recommended: "Internal" (Google Workspace domain). An "External" app left in "Testing" works for its test users only, and Google ends its connection after 7 days: you must click Connect again every week.</li>
+                                    <li>Create credentials: "OAuth client ID", application type "Web application".</li>
+                                    <li>Add the redirect URI shown above as an authorised redirect URI. It must be exactly this address and use https (Google refuses http except for localhost). It is built from the system parameter web.base.url: behind a proxy, set it to the public https address and set web.base.url.freeze to True.</li>
+                                    <li>Copy the client ID and the client secret into this form, save, then click Connect and accept the access.</li>
+                                    <li>Optional: put a folder ID in "Root folder ID" (the last part of the folder's address), or a shared drive ID.</li>
+                                </ol>
+                            </div>
+                            <div invisible="provider != 'onedrive'">
+                                <h3>OneDrive / SharePoint: register an app in Microsoft Entra ID</h3>
+                                <ol>
+                                    <li>Open entra.microsoft.com, App registrations, New registration.</li>
+                                    <li>Supported account types: your organisation (or any organisation and personal accounts).</li>
+                                    <li>Redirect URI: platform "Web", the redirect URI shown above.</li>
+                                    <li>API permissions (delegated): Files.ReadWrite.All, Sites.ReadWrite.All, User.Read, offline_access.</li>
+                                    <li>Certificates and secrets: create a client secret and copy its value.</li>
+                                    <li>Copy the application (client) ID, the directory (tenant) ID (or "common") and the secret here, save, then click Connect.</li>
+                                    <li>SharePoint: put the drive ID of the document library in "Shared drive ID".</li>
+                                </ol>
+                            </div>
+                            <div invisible="provider != 'dropbox'">
+                                <h3>Dropbox: create your own Dropbox app</h3>
+                                <ol>
+                                    <li>Open dropbox.com/developers/apps, Create app, "Scoped access", "Full Dropbox" or "App folder".</li>
+                                    <li>Permissions: files.metadata.read, files.metadata.write, files.content.read, files.content.write, account_info.read.</li>
+                                    <li>Settings: add the redirect URI shown above.</li>
+                                    <li>Copy the app key (client ID) and the app secret here, save, then click Connect.</li>
+                                </ol>
+                            </div>
+                            <div invisible="provider != 's3'">
+                                <h3>Amazon S3 or an S3-compatible storage</h3>
+                                <ol>
+                                    <li>Create a bucket (keep "Block public access" on).</li>
+                                    <li>Create an IAM user (or an access key of your provider) allowed to list the bucket and to read, write and delete its objects.</li>
+                                    <li>Enter the bucket, the region, the access key ID and the secret access key here.</li>
+                                    <li>Wasabi, MinIO, Backblaze B2, DigitalOcean Spaces: also enter the endpoint URL and tick "Path-style addressing" if your provider needs it.</li>
+                                    <li>Save, then click Test connection.</li>
+                                </ol>
+                            </div>
+                            <p class="text-muted">The credentials stay on this Odoo server: they are never shown again, never sent to the browser and never written to the log. Elaf Development runs no server and sees none of your files.</p>
+                        </page>
+                        <page string="Rules" name="rules">
+                            <field name="rule_ids" readonly="1">
+                                <list>
+                                    <field name="sequence"/>
+                                    <field name="name"/>
+                                    <field name="model_id"/>
+                                    <field name="direction"/>
+                                    <field name="active"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_cloud_account_search" model="ir.ui.view">
+        <field name="name">elaf.cloud.account.search</field>
+        <field name="model">elaf.cloud.account</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <filter name="connected" string="Connected" domain="[('state', '=', 'connected')]"/>
+                <filter name="error" string="In error" domain="[('state', '=', 'error')]"/>
+                <filter name="archived" string="Archived" domain="[('active', '=', False)]"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_cloud_account" model="ir.actions.act_window">
+        <field name="name">Cloud accounts</field>
+        <field name="res_model">elaf.cloud.account</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Connect your first cloud storage</p>
+            <p>Create an account, enter the credentials of your own app registration and click Connect.</p>
+        </field>
+    </record>
+</odoo>
