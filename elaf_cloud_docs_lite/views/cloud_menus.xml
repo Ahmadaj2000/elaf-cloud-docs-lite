@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_cloud_root" name="Cloud Documents" sequence="46"
+              web_icon="elaf_cloud_docs_lite,static/description/icon.png"
+              groups="group_cloud_manager"/>
+    <menuitem id="menu_cloud_dashboard" name="Dashboard" parent="menu_cloud_root"
+              action="action_cloud_dashboard" sequence="1"/>
+    <menuitem id="menu_cloud_sync" name="Sync" parent="menu_cloud_root" sequence="10"/>
+    <menuitem id="menu_cloud_files" name="Synced files" parent="menu_cloud_sync" action="action_cloud_file" sequence="10"/>
+    <menuitem id="menu_cloud_jobs" name="Queue" parent="menu_cloud_sync" action="action_cloud_job" sequence="20"/>
+    <menuitem id="menu_cloud_log" name="Log" parent="menu_cloud_sync" action="action_cloud_log" sequence="30"/>
+    <menuitem id="menu_cloud_config" name="Configuration" parent="menu_cloud_root" sequence="50"/>
+    <menuitem id="menu_cloud_accounts" name="Cloud accounts" parent="menu_cloud_config" action="action_cloud_account" sequence="10"/>
+    <menuitem id="menu_cloud_rules" name="Folder rules" parent="menu_cloud_config" action="action_cloud_rule" sequence="20"/>
+    <menuitem id="menu_cloud_settings" name="Settings" parent="menu_cloud_config" action="action_cloud_settings"
+              sequence="90" groups="base.group_system"/>
+    <menuitem id="menu_cloud_comparison" name="Lite vs Pro" parent="menu_cloud_root"
+              action="action_cloud_comparison" sequence="95"/>
+</odoo>
