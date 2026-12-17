@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="elaf_cloud_docs_lite.PanelItem" owl="1">
+        <DropdownItem class="'o_elaf_cloud_panel_item'" onSelected.bind="open">
+            <i class="fa fa-fw fa-cloud me-1" aria-hidden="true"/>Cloud folder
+        </DropdownItem>
+    </t>
+
+    <t t-name="elaf_cloud_docs_lite.PanelDialog" owl="1">
+        <Dialog title="dialogTitle" size="'lg'">
+            <div class="o_elaf_cloud_panel">
+                <div t-if="state.loading and !state.data" class="text-center text-muted p-4">
+                    <i class="fa fa-circle-o-notch fa-spin me-2" aria-hidden="true"/>Loading…
+                </div>
+                <div t-elif="state.error" class="alert alert-danger" role="alert" t-esc="state.error"/>
+                <t t-elif="state.data">
+                    <t t-set="d" t-value="state.data"/>
+                    <div class="d-flex flex-wrap gap-2 align-items-center mb-3">
+                        <div class="flex-grow-1">
+                            <div t-if="d.folder_path"><strong t-esc="d.folder_path"/> <span class="text-muted" t-esc="d.provider"/></div>
+                            <div t-else="" class="text-muted">No cloud folder yet: it is created with the first upload.</div>
+                        </div>
+                        <a t-if="d.folder_url" class="btn btn-primary btn-sm" t-att-href="d.folder_url" target="_blank" rel="noopener noreferrer">
+                            <i class="fa fa-external-link me-1" aria-hidden="true"/>Open the cloud folder
+                        </a>
+                        <button t-if="d.can_sync" class="btn btn-secondary btn-sm" t-att-disabled="state.busy" t-on-click="() => this.syncNow()">
+                            <i class="fa fa-refresh me-1" aria-hidden="true"/>Sync now
+                        </button>
+                    </div>
+                    <div t-if="!d.files.length" class="text-muted">This record has no attachment you may read.</div>
+                    <table t-else="" class="table table-sm align-middle mb-0">
+                        <thead><tr><th>File</th><th>Status</th><th class="text-end">Size</th><th>Last sync</th></tr></thead>
+                        <tbody>
+                            <tr t-foreach="d.files" t-as="f" t-key="f.attachment_id">
+                                <td>
+                                    <a t-if="f.web_url" t-att-href="f.web_url" target="_blank" rel="noopener noreferrer" t-esc="f.name"/>
+                                    <span t-else="" t-esc="f.name"/>
+                                    <span t-if="f.conflict" class="badge text-bg-warning ms-1">Conflict</span>
+                                </td>
+                                <td><span t-attf-class="badge {{ tone(f.state) === 'ok' ? 'text-bg-success' : (tone(f.state) === 'bad' ? 'text-bg-danger' : (tone(f.state) === 'warn' ? 'text-bg-warning' : 'text-bg-light')) }}" t-esc="f.state_label"/></td>
+                                <td class="text-end" t-esc="formatBytes(f.size)"/>
+                                <td t-esc="localDate(f.last_sync)"/>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="text-muted small mt-3 mb-0">You see the attachments of this record that your access rights allow. New and changed attachments are sent by the sync queue every few minutes.</p>
+                </t>
+            </div>
+            <t t-set-slot="footer">
+                <button class="btn btn-secondary" t-on-click="props.close">Close</button>
+            </t>
+        </Dialog>
+    </t>
+</templates>
