@@ -1,0 +1,3272 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* elaf_cloud_docs_lite
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 15.0-20240924\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-17 17:48+0000\n"
+"PO-Revision-Date: 2026-12-17 17:48+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.js:0
+#, python-format
+msgid "%(count)s cloud-only files"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.js:0
+#, python-format
+msgid "%(count)s connected"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.js:0
+#, python-format
+msgid "%(count)s demo"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.js:0
+#, python-format
+msgid "%(count)s failed"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.js:0
+#, python-format
+msgid "%(count)s files left"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.js:0
+#, python-format
+msgid "%(count)s files waiting for Pro"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.js:0
+#, python-format
+msgid "%(count)s in error"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.js:0
+#, python-format
+msgid "%(count)s in total"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.js:0
+#, python-format
+msgid "%(count)s pending"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.js:0
+#, python-format
+msgid "%(count)s waiting for Pro"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_edition.py:0
+#, python-format
+msgid ""
+"%(feature)s is available in the Pro edition of Cloud Documents. Open Cloud "
+"Documents > Lite vs Pro to compare editions."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid ""
+"%(provider)s refused the stored authorisation (%(reason)s). Open the account"
+" and click Connect again."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.js:0
+#, python-format
+msgid "%(used)s of %(limit)s cloud accounts"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.js:0
+#, python-format
+msgid "%(used)s of %(limit)s files"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.js:0
+#, python-format
+msgid "%(used)s of %(limit)s files of the Lite allowance are used."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.js:0
+#, python-format
+msgid "%(used)s of %(limit)s folder rules"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "%(what)s in %(folder)s."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "%s cloud account."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "%s folder rule, so one model of your choice."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid "%s is a demo account without a real connection."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_mask.py:0
+#, python-format
+msgid "(restricted)"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid "A demo account cannot be connected. Create a real account."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid "A demo account has no real connection to test."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.actions.act_window,help:elaf_cloud_docs_lite.action_cloud_rule
+msgid ""
+"A rule picks a model (for example Sales Orders), an optional filter and a "
+"folder template."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_rule.py:0
+#, python-format
+msgid ""
+"A two-way rule needs {id} in its folder template (one folder per record)."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_domain.py:0
+#, python-format
+msgid "A value list of the filter is too long."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid ""
+"API permissions (delegated): Files.ReadWrite.All, Sites.ReadWrite.All, "
+"User.Read, offline_access."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__account_id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_folder__account_id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__account_id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_log__account_id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_oauth_state__account_id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__account_id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_secret__account_id
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_file_search
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_job_search
+#, python-format
+msgid "Account"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid "Account authorised."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_log__event__error
+msgid "Account error"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid "Accounts"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Accounts in error"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__action
+msgid "Action"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__active
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__active
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_folder__state__active
+msgid "Active"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid ""
+"Add OneDrive/SharePoint, Dropbox and S3, unlimited files, two-way sync, "
+"cloud-only storage that frees your database, folder lifecycle and a bulk "
+"initial sync with the Pro edition."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid ""
+"Add the redirect URI shown above as an authorised redirect URI. It must be "
+"exactly this address and use https (Google refuses http except for "
+"localhost). It is built from the system parameter web.base.url: behind a "
+"proxy, set it to the public https address and set web.base.url.freeze to "
+"True."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid ""
+"All limits are removed. Your Lite account, rules and synced files were kept."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "Already up to date."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_account__provider__s3
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_log__provider__s3
+msgid "Amazon S3 / S3-compatible"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "Amazon S3 or an S3-compatible storage"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Amazon S3, Wasabi, MinIO, Backblaze B2, DigitalOcean Spaces"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.constraint,message:elaf_cloud_docs_lite.constraint_elaf_cloud_file_attachment_account_uniq
+msgid "An attachment is stored once per account."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "Another file already uses the name “%s” in this folder."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_folder__state__archived
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_search
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_rule_form
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_rule_search
+#, python-format
+msgid "Archived"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Archived and deleted records: move or delete their folders"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__on_archive
+msgid "Archived records"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model,name:elaf_cloud_docs_lite.model_ir_attachment
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__attachment_id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__attachment_id
+msgid "Attachment"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__attachment_name
+msgid "Attachment Name"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/ir_attachment.py:0
+#, python-format
+msgid "Attachment deleted"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__source_name
+msgid "Attachment name at the last sync"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_rule_form
+msgid ""
+"Attachments of the matching records are uploaded into the record folder, by the sync queue\n"
+"                        (every few minutes). Binary fields (images, PDF fields) are not synced: only the record's attachments.\n"
+"                        The first matching rule (lowest sequence) wins."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid ""
+"Attachments of your records, stored in your own cloud. Every upload is "
+"queued, verified and logged."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__attempts
+msgid "Attempts"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/controllers/main.py:0
+#, python-format
+msgid "Back to Odoo"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/controllers/main.py:0
+#, python-format
+msgid "Back to the account"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid "Back to the dashboard"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__root_path
+msgid "Base folder"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_job__action__restore
+msgid "Bring back into Odoo"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_job_form
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_job_list
+msgid "Cancel"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_job__state__cancelled
+msgid "Cancelled"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid "Capability"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "Certificates and secrets: create a client secret and copy its value."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "Changed in Odoo and in the cloud: the cloud version was kept as “%s”."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__changes_cursor
+msgid "Changes Cursor"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_folder__checked_at
+msgid "Checked At"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.actions.act_window,help:elaf_cloud_docs_lite.action_cloud_rule
+msgid "Choose which records send their files to the cloud"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__client_id
+msgid "Client ID"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__client_secret_input
+msgid "Client secret"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/panel/cloud_panel.xml:0
+#, python-format
+msgid "Close"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__cloud_id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_folder__cloud_id
+msgid "Cloud"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__cloud_checksum
+msgid "Cloud Checksum"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/controllers/main.py:0
+#: code:addons/elaf_cloud_docs_lite/controllers/main.py:0
+#: code:addons/elaf_cloud_docs_lite/controllers/main.py:0
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#: model:ir.actions.client,name:elaf_cloud_docs_lite.action_cloud_dashboard
+#: model:ir.module.category,name:elaf_cloud_docs_lite.module_category_elaf_cloud
+#: model:ir.ui.menu,name:elaf_cloud_docs_lite.menu_cloud_root
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.res_config_settings_view_form_elaf_cloud
+#, python-format
+msgid "Cloud Documents"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model,name:elaf_cloud_docs_lite.model_elaf_cloud_oauth_state
+msgid "Cloud Documents OAuth state (internal)"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model,name:elaf_cloud_docs_lite.model_elaf_cloud_dashboard
+msgid "Cloud Documents dashboard"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model,name:elaf_cloud_docs_lite.model_elaf_cloud_edition
+msgid "Cloud Documents edition helpers"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid "Cloud Documents editions"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model,name:elaf_cloud_docs_lite.model_elaf_cloud_log
+msgid "Cloud Documents log"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model,name:elaf_cloud_docs_lite.model_elaf_cloud_provider
+msgid "Cloud Documents provider registry"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model,name:elaf_cloud_docs_lite.model_elaf_cloud_secret
+msgid "Cloud Documents secret (internal)"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model,name:elaf_cloud_docs_lite.model_elaf_cloud_usage
+msgid "Cloud Documents usage counter"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model,name:elaf_cloud_docs_lite.model_elaf_cloud_mask_mixin
+msgid "Cloud Documents: mask names of unreadable records"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.actions.server,name:elaf_cloud_docs_lite.cron_cloud_queue_ir_actions_server
+#: model:ir.cron,cron_name:elaf_cloud_docs_lite.cron_cloud_queue
+#: model:ir.cron,name:elaf_cloud_docs_lite.cron_cloud_queue
+msgid "Cloud Documents: process the sync queue"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__cloud_revision
+msgid "Cloud Revision"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model,name:elaf_cloud_docs_lite.model_elaf_cloud_account
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "Cloud account"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#: model:ir.actions.act_window,name:elaf_cloud_docs_lite.action_cloud_account
+#: model:ir.ui.menu,name:elaf_cloud_docs_lite.menu_cloud_accounts
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.res_config_settings_view_form_elaf_cloud
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_list
+#, python-format
+msgid "Cloud accounts"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_ir_attachment__elaf_cloud_file_id
+msgid "Cloud file"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/panel/cloud_panel.js:0
+#: code:addons/elaf_cloud_docs_lite/static/src/panel/cloud_panel.xml:0
+#, python-format
+msgid "Cloud folder"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model,name:elaf_cloud_docs_lite.model_elaf_cloud_rule
+msgid "Cloud folder rule"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__name
+msgid "Cloud name"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_file__state__cloud_only
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_rule__storage_mode__cloud_only
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_file_search
+msgid "Cloud only"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,help:elaf_cloud_docs_lite.field_elaf_cloud_rule__storage_mode
+msgid ""
+"Cloud only: once the cloud copy is verified, the Odoo copy is replaced by a "
+"link. Features that read the file content inside Odoo (reprinting a stored "
+"report, attaching the file to an email, zip downloads) then get an empty "
+"file: use it for archives, not for documents Odoo still sends."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model,name:elaf_cloud_docs_lite.model_elaf_cloud_folder
+msgid "Cloud record folder"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model,name:elaf_cloud_docs_lite.model_elaf_cloud_job
+msgid "Cloud sync job"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "Cloud version kept as “%s”."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Cloud-only files"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/__init__.py:0
+#, python-format
+msgid ""
+"Cloud-only files exist: Odoo keeps no other copy of them and uninstalling "
+"would break their links for good. Bring them back into Odoo first (folder "
+"rule, “Bring files back into Odoo”), then uninstall."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/models/cloud_edition.py:0
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid "Cloud-only storage"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Cloud-only storage after a verified upload"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Cloud-only storage: free database and filestore space"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Companies"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__company_id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__company_id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_folder__company_id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__company_id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_log__company_id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__company_id
+msgid "Company"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model,name:elaf_cloud_docs_lite.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.ui.menu,name:elaf_cloud_docs_lite.menu_cloud_config
+msgid "Configuration"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid ""
+"Configure the OAuth consent screen. Recommended: \"Internal\" (Google "
+"Workspace domain). An \"External\" app left in \"Testing\" works for its "
+"test users only, and Google ends its connection after 7 days: you must click"
+" Connect again every week."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/panel/cloud_panel.xml:0
+#, python-format
+msgid "Conflict"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_log__event__conflict
+msgid "Conflict (both kept)"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__conflict_note
+msgid "Conflict Note"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Conflict list"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Conflict list, Sync now per record and per rule"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_file_search
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_log_search
+#, python-format
+msgid "Conflicts"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "Connect"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "Connect again"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid ""
+"Connect your Google Drive with your own Google Cloud app registration, then "
+"create a folder rule."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.actions.act_window,help:elaf_cloud_docs_lite.action_cloud_account
+msgid "Connect your first cloud storage"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_account__state__connected
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_log__event__connected
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_search
+msgid "Connected"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__connected_as
+msgid "Connected As"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid "Connected as %s."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "Connection"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid "Connection failed"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid "Connection works"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.res_config_settings_view_form_elaf_cloud
+msgid "Connections"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid ""
+"Copy the app key (client ID) and the app secret here, save, then click "
+"Connect."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid ""
+"Copy the application (client) ID, the directory (tenant) ID (or \"common\") "
+"and the secret here, save, then click Connect."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid ""
+"Copy the client ID and the client secret into this form, save, then click "
+"Connect and accept the access."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__counted
+msgid "Counted"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,help:elaf_cloud_docs_lite.field_elaf_cloud_file__counted
+msgid "Counted in the Lite allowance (once per file, never refunded)."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "Create a bucket (keep \"Block public access\" on)."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid "Create a folder rule"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid ""
+"Create an IAM user (or an access key of your provider) allowed to list the "
+"bucket and to read, write and delete its objects."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.actions.act_window,help:elaf_cloud_docs_lite.action_cloud_account
+msgid ""
+"Create an account, enter the credentials of your own app registration and "
+"click Connect."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "Create credentials: \"OAuth client ID\", application type \"Web application\"."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__created_by
+msgid "Created By"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__create_uid
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__create_uid
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_folder__create_uid
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__create_uid
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_log__create_uid
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_oauth_state__create_uid
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__create_uid
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_usage__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__create_date
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__create_date
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_folder__create_date
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__create_date
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_log__create_date
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_oauth_state__create_date
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__create_date
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_usage__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__secret_state
+msgid "Credentials"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.ui.menu,name:elaf_cloud_docs_lite.menu_cloud_dashboard
+msgid "Dashboard"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Dashboard, English and Arabic"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_log_list
+msgid "Date"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_rule__on_delete__delete
+msgid "Delete the folder"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_folder__state__deleted
+msgid "Deleted"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_file__state__local_deleted
+msgid "Deleted in Odoo"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_file__state__deleted_cloud
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_log__event__cloud_deleted
+msgid "Deleted in the cloud"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__on_delete
+msgid "Deleted records"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_rule.py:0
+#, python-format
+msgid ""
+"Deleting folders in the cloud must first be allowed in the settings (Cloud "
+"Documents > Configuration > Settings)."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_account__state__demo
+msgid "Demo (no connection)"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__direction
+msgid "Direction"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "Disconnect"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid "Discover Pro"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__display_name
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__display_name
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_folder__display_name
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__display_name
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_log__display_name
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_oauth_state__display_name
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__display_name
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_secret__display_name
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_usage__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__domain
+msgid "Domain"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_job__state__done
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_job_search
+msgid "Done"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__done_at
+msgid "Done At"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_account__provider__dropbox
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_log__provider__dropbox
+#, python-format
+msgid "Dropbox"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "Dropbox: create your own Dropbox app"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_domain.py:0
+#: code:addons/elaf_cloud_docs_lite/models/cloud_domain.py:0
+#, python-format
+msgid "Each condition of the filter must be (field, operator, value)."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__edition_is_pro
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__edition_is_pro
+msgid "Edition Is Pro"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid ""
+"Enter the bucket, the region, the access key ID and the secret access key "
+"here."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid ""
+"Enter the client ID and the client secret of your own app registration "
+"first."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__error
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_account__state__error
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_file__state__error
+#, python-format
+msgid "Error"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_file_search
+msgid "Errors"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_log__event
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_log_search
+msgid "Event"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__template_preview
+msgid "Example folder"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_oauth_state__expires_at
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_secret__expires_at
+msgid "Expires At"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_job__state__failed
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_log__event__failed
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_list
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_job_search
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_rule_list
+#, python-format
+msgid "Failed"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__failed_count
+msgid "Failed Count"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Failed jobs"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid "Feature comparison"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/panel/cloud_panel.xml:0
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_folder__file_ids
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__file_id
+#, python-format
+msgid "File"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__file_count
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__file_count
+msgid "File Count"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_log__file_name
+msgid "File Name"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid "File or folder"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_rule_form
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_rule_list
+#, python-format
+msgid "Files"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid ""
+"Files already synced stay available, settings stay editable and the account "
+"can always be removed."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.actions.act_window,help:elaf_cloud_docs_lite.action_cloud_file
+msgid ""
+"Files appear here once a rule matches a record and the queue has uploaded "
+"its attachments."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid "Files in the cloud"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid "Files synced (30 days)"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Files synced in the last 30 days"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Files synced in total"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid "Files waiting for Pro"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Files with a conflict"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__folder_id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__folder_id
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_log__event__folder
+msgid "Folder"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__folder_template
+msgid "Folder Template"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,help:elaf_cloud_docs_lite.field_elaf_cloud_account__root_path
+msgid "Folder created under the root for everything this account stores."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "Folder now “%s”."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,help:elaf_cloud_docs_lite.field_elaf_cloud_rule__folder_template
+msgid ""
+"Folder of each record. Tokens: {model_label}, {record_name}, {id}, {year}, "
+"{month}, {company}, {partner} and any text or many-to-one field of the "
+"model, e.g. {name}. Use / for sub-folders."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid ""
+"Folder per record from a template, files of the record uploaded "
+"automatically"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_rule_form
+msgid "Folder rule"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#: model:ir.actions.act_window,name:elaf_cloud_docs_lite.action_cloud_rule
+#: model:ir.ui.menu,name:elaf_cloud_docs_lite.menu_cloud_rules
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_rule_list
+#, python-format
+msgid "Folder rules"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Folder rules (models)"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "Folder scan failed (%s); the queue goes on."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Folders of archived and deleted records"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_account__provider__gdrive
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_log__provider__gdrive
+msgid "Google Drive"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Google Drive (My Drive and shared drives)"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Google Drive only."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "Google Drive: connect with your own Google Cloud project"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "Handed over to account %s."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__has_conflict
+msgid "Has Conflict"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_rule_form
+msgid "How"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.res_config_settings_view_form_elaf_cloud
+msgid ""
+"How often the queue sends new and changed attachments. Uploads never run "
+"inside a user's request."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid "How upgrading works"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_folder__id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_log__id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_oauth_state__id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_secret__id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_usage__id
+msgid "ID"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,help:elaf_cloud_docs_lite.field_elaf_cloud_job__key
+msgid "Idempotency key: one pending job per key."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_search
+msgid "In error"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid "Included"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Initial sync of existing attachments (with a dry run)"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Initial sync of existing attachments with a dry run"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid ""
+"Install the Pro module (Cloud Documents) on this database. Your account, "
+"rules, synced files and log are kept exactly as they are, every Lite limit "
+"is removed and the files waiting for Pro are sent."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid ""
+"Interrupted %s times (the server stopped the worker): not tried again. Use "
+"Retry once the cause is fixed."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__job_failed_count
+msgid "Job Failed Count"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_log__job_ref
+msgid "Job ID"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__job_pending_count
+msgid "Job Pending Count"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_res_config_settings__elaf_cloud_batch
+msgid "Jobs per account and run"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_rule__storage_mode__copy
+msgid "Keep a copy in Odoo"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_rule__on_archive__keep
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_rule__on_delete__keep
+msgid "Keep the folder"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__key
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_secret__key
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_usage__key
+msgid "Key"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__last_error
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__last_error
+msgid "Last Error"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account____last_update
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file____last_update
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_folder____last_update
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job____last_update
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_log____last_update
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_oauth_state____last_update
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule____last_update
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_secret____last_update
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_usage____last_update
+msgid "Last Modified on"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__last_run
+msgid "Last Run"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__last_sync
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__last_sync
+msgid "Last Sync"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__last_test_at
+msgid "Last Test At"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__write_uid
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__write_uid
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_folder__write_uid
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__write_uid
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_log__write_uid
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_oauth_state__write_uid
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__write_uid
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_usage__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__write_date
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__write_date
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_folder__write_date
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__write_date
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_log__write_date
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_oauth_state__write_date
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__write_date
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_usage__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_usage__last_used_at
+msgid "Last Used At"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/panel/cloud_panel.xml:0
+#, python-format
+msgid "Last sync"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_usage__cap
+msgid "Limit"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "Links are not files: nothing to upload."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid "Lite"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid "Lite Edition"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid "Lite allowance"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid "Lite edition limits"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid ""
+"Lite edition: Google Drive. OneDrive/SharePoint, Dropbox and S3 are part of "
+"the Pro edition."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_rule_form
+msgid ""
+"Lite edition: Odoo → Cloud, keeping a copy in Odoo, folders kept when records are archived or deleted.\n"
+"                        Two-way sync, cloud-only storage and folder lifecycle options are part of the Pro edition."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#: model:ir.actions.client,name:elaf_cloud_docs_lite.action_cloud_comparison
+#: model:ir.ui.menu,name:elaf_cloud_docs_lite.menu_cloud_comparison
+#, python-format
+msgid "Lite vs Pro"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#: code:addons/elaf_cloud_docs_lite/static/src/panel/cloud_panel.xml:0
+#, python-format
+msgid "Loading…"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__local_checksum
+msgid "Local Checksum"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#: model:ir.actions.act_window,name:elaf_cloud_docs_lite.action_cloud_log
+#: model:ir.ui.menu,name:elaf_cloud_docs_lite.menu_cloud_log
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_log_list
+#, python-format
+msgid "Log"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:res.groups,name:elaf_cloud_docs_lite.group_cloud_manager
+msgid "Manager"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:res.groups,comment:elaf_cloud_docs_lite.group_cloud_manager
+msgid ""
+"Manages folder rules, follows the queue and the log. Cloud credentials can "
+"only be entered by administrators (Settings)."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_log__message
+msgid "Message"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__model_id
+msgid "Model"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__model_name
+msgid "Model name"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_rule__on_archive__move
+msgid "Move to \"Archived\""
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_rule__on_delete__move
+msgid "Move to \"Deleted\""
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_job__action__delete
+msgid "Move to trash"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_log__event__moved
+msgid "Moved"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "Moved to the provider's trash."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_log__event__trashed
+msgid "Moved to trash"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_edition.py:0
+#, python-format
+msgid "Moving or deleting the folder of deleted records"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_edition.py:0
+#, python-format
+msgid "Moving the folder of archived records"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Multi-company"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__name
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_folder__name
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__name
+msgid "Name"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_file__state__needs_pro
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_job__state__needs_pro
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_file_search
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_job_search
+msgid "Needs Pro"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_log__event__needs_pro
+msgid "Needs Pro (Lite limit)"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.actions.act_window,help:elaf_cloud_docs_lite.action_cloud_job
+msgid ""
+"New and changed attachments of the records covered by a rule are queued here"
+" and sent every few minutes."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__next_try
+msgid "Next Try"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "No active rule matches this record."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid "No cloud account yet"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/panel/cloud_panel.xml:0
+#, python-format
+msgid "No cloud folder yet: it is created with the first upload."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid ""
+"No failed job. Transient errors are retried automatically with back-off."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.actions.act_window,help:elaf_cloud_docs_lite.action_cloud_file
+msgid "No file synced yet"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid "No rule yet."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_account__state__draft
+msgid "Not connected"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid "Not included"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Not synced"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "Nothing to remove in the cloud."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_res_config_settings__elaf_cloud_redirect_uri
+msgid "OAuth redirect URI"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,help:elaf_cloud_docs_lite.field_elaf_cloud_file__local_checksum
+msgid "Odoo checksum (SHA-1) of the content last sent or received."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Odoo to cloud only, keeping a copy in Odoo."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_rule__direction__push
+msgid "Odoo → Cloud"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "One"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "One company."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.constraint,message:elaf_cloud_docs_lite.constraint_elaf_cloud_usage_key_uniq
+msgid "One counter per key."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.constraint,message:elaf_cloud_docs_lite.constraint_elaf_cloud_folder_record_uniq
+msgid "One folder per record and account."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.constraint,message:elaf_cloud_docs_lite.constraint_elaf_cloud_secret_account_key_uniq
+msgid "One secret per key and account."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_account__provider__onedrive
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_log__provider__onedrive
+#, python-format
+msgid "OneDrive / SharePoint"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid ""
+"OneDrive / SharePoint, Dropbox and Amazon S3 (and S3-compatible) accounts"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "OneDrive / SharePoint: register an app in Microsoft Entra ID"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid "Only administrators (Settings) may manage cloud credentials."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "Only attachments of a record are synced."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid ""
+"Open console.cloud.google.com, create (or choose) a project and enable the "
+"\"Google Drive API\"."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid ""
+"Open dropbox.com/developers/apps, Create app, \"Scoped access\", \"Full "
+"Dropbox\" or \"App folder\"."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "Open entra.microsoft.com, App registrations, New registration."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_file_form
+msgid "Open in the cloud"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/panel/cloud_panel.xml:0
+#, python-format
+msgid "Open the cloud folder"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid "Open the log"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_file_form
+msgid "Open the record"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,help:elaf_cloud_docs_lite.field_elaf_cloud_rule__domain
+msgid ""
+"Optional filter: a list of conditions with literal values, for example "
+"[(\"state\", \"=\", \"sale\")]."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,help:elaf_cloud_docs_lite.field_elaf_cloud_account__drive_id
+msgid ""
+"Optional. Google Drive: the ID of a shared drive. Pro (OneDrive/SharePoint):"
+" the drive ID of a SharePoint document library."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,help:elaf_cloud_docs_lite.field_elaf_cloud_account__root_folder_id
+msgid ""
+"Optional. Google Drive: the ID of the folder under which Odoo creates its "
+"folders (the last part of the folder's address). Empty: the root of My Drive"
+" (or of the shared drive)."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid ""
+"Optional: put a folder ID in \"Root folder ID\" (the last part of the "
+"folder's address), or a shared drive ID."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__orig_res_id
+msgid "Orig Res"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__orig_res_model
+msgid "Orig Res Model"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "Paste a client secret to set or replace it"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.res_config_settings_view_form_elaf_cloud
+msgid ""
+"Paste this address as the redirect URI of your own app registration (Google "
+"Cloud project)."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_folder__path
+msgid "Path"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_file__state__pending
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_job__state__pending
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_list
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_job_search
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_rule_form
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_rule_list
+#, python-format
+msgid "Pending"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__pending_count
+msgid "Pending Count"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Pending jobs"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid ""
+"Permissions: files.metadata.read, files.metadata.write, files.content.read, "
+"files.content.write, account_info.read."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid "Please wait a few seconds before trying again."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid "Pro"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid "Pro Edition"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid "Pro Edition installed"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid "Pro edition"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid "Pro edition installed"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_log_search
+msgid "Problems"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__provider
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__provider
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__provider
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_log__provider
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__provider
+msgid "Provider"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_folder__pulled_at
+msgid "Pulled At"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid "Questions:"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#: model:ir.ui.menu,name:elaf_cloud_docs_lite.menu_cloud_jobs
+#, python-format
+msgid "Queue"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Queue with retries, back-off and an append-only log"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_job_list
+msgid "Queued on"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__quota_checked_at
+msgid "Quota Checked At"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__quota_total
+msgid "Quota Total"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__quota_used
+msgid "Quota Used"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_job__action__pull
+msgid "Receive from the cloud"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_log__event__pulled
+msgid "Received from the cloud"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid "Recent failures"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__record_name
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_folder__record_name
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__record_name
+msgid "Record Name"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_folder__record_write_date
+msgid "Record Write Date"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_folder__state__orphan
+msgid "Record deleted, kept"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_folder__state__moved_deleted
+msgid "Record deleted, moved"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "Record folder ready."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid ""
+"Record panel: the cloud folder and the synced files, with each user's own "
+"rights"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid "Records with a cloud folder"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__redirect_uri
+msgid "Redirect URI"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "Redirect URI: platform \"Web\", the redirect URI shown above."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid "Refresh"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "Remove the stored authorisation? Synced files stay in the cloud."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_job__action__rename
+msgid "Rename or move folder"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_log__event__renamed
+msgid "Renamed"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__res_id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_folder__res_id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__res_id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_log__res_id
+msgid "Res"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__res_model
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_folder__res_model
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__res_model
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_log__res_model
+msgid "Res Model"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_log__event__restored
+msgid "Restored"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_job_form
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_job_list
+#, python-format
+msgid "Retry"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "Retry requested."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__root_folder_id
+msgid "Root folder ID"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__rule_id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_folder__rule_id
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__rule_id
+#, python-format
+msgid "Rule"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_log__rule_ref
+msgid "Rule ID"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__rule_ids
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "Rules"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid "Run the queue now"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_res_config_settings__elaf_cloud_interval
+msgid "Run the sync queue every (minutes)"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "Save, then click Test connection."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:res.groups,comment:elaf_cloud_docs_lite.group_cloud_user
+msgid ""
+"Sees the cloud folder and the synced files of the records they may read."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_rule.py:0
+#, python-format
+msgid ""
+"Separate {id} from the text and the tokens around it, e.g. “{record_name} "
+"({id})”."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__sequence
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.actions.act_window,name:elaf_cloud_docs_lite.action_cloud_settings
+#: model:ir.ui.menu,name:elaf_cloud_docs_lite.menu_cloud_settings
+msgid "Settings"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "Settings: add the redirect URI shown above."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "Setup help"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid ""
+"SharePoint: put the drive ID of the document library in \"Shared drive ID\"."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__drive_id
+msgid "Shared drive ID"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/panel/cloud_panel.xml:0
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__size
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_file__verified__size
+#, python-format
+msgid "Size"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_file__verified__checksum
+msgid "Size and checksum"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_file__verified__download
+msgid "Size and downloaded copy"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_log__event__skipped
+msgid "Skipped"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/ir_attachment.py:0
+#, python-format
+msgid "Sorry, you are not allowed to access this document."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid "Space saved in Odoo"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_log__user_id
+msgid "Started by"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_account__state
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__state
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_folder__state
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_job__state
+msgid "State"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_oauth_state__state_hash
+msgid "State Hash"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#: code:addons/elaf_cloud_docs_lite/static/src/panel/cloud_panel.xml:0
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_file_search
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_job_search
+#, python-format
+msgid "Status"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "Storage"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__storage_mode
+msgid "Storage Mode"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid "Storage used"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid "Stored in the cloud"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid "Support:"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid ""
+"Supported account types: your organisation (or any organisation and personal"
+" accounts)."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.ui.menu,name:elaf_cloud_docs_lite.menu_cloud_sync
+msgid "Sync"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_job_form
+msgid "Sync job"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/panel/cloud_panel.xml:0
+#, python-format
+msgid "Sync now"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Sync now per record and per rule"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.actions.act_window,name:elaf_cloud_docs_lite.action_cloud_job
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.res_config_settings_view_form_elaf_cloud
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_job_list
+msgid "Sync queue"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_file__state__synced
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_file_search
+msgid "Synced"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model,name:elaf_cloud_docs_lite.model_elaf_cloud_file
+msgid "Synced cloud file"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_file_form
+msgid "Synced file"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#: model:ir.actions.act_window,name:elaf_cloud_docs_lite.action_cloud_file
+#: model:ir.ui.menu,name:elaf_cloud_docs_lite.menu_cloud_files
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_file_list
+#, python-format
+msgid "Synced files"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "Test connection"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_file.py:0
+#, python-format
+msgid "The Cloud Documents log cannot be changed."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_file.py:0
+#, python-format
+msgid "The Cloud Documents log cannot be deleted."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_file.py:0
+#, python-format
+msgid "The Cloud Documents log is written by the sync engine only."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.js:0
+#, python-format
+msgid ""
+"The Lite allowance of %(limit)s files is used. Files already synced stay "
+"available; new files wait in the queue as “Needs Pro” (%(waiting)s now)."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_edition.py:0
+#, python-format
+msgid ""
+"The Lite edition allows %(limit)s cloud account (archived accounts count "
+"too). The Pro edition has unlimited accounts on Google Drive, "
+"OneDrive/SharePoint, Dropbox and S3."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_edition.py:0
+#, python-format
+msgid ""
+"The Lite edition allows %(limit)s folder rule (archived rules count too), so"
+" one model. The Pro edition has unlimited rules."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid ""
+"The Lite edition syncs up to 200 files in total. This file is queued until "
+"Pro is installed. Files already synced stay available."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_edition.py:0
+#, python-format
+msgid ""
+"The Lite edition works with one company: %(company)s. The Pro edition "
+"supports multi-company."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,help:elaf_cloud_docs_lite.field_elaf_cloud_account__client_id
+msgid "The OAuth client (application) ID of your own app registration."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid "The account %s is not authorised yet: click Connect."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "The attachment no longer exists."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_secret.py:0
+#, python-format
+msgid "The authorisation request is missing or invalid."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "The checksum of the stored file does not match."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid ""
+"The cloud copy of this cloud-only file is missing (deleted or in the "
+"provider's trash): Odoo has no other copy. Restore it in the cloud, then use"
+" Retry."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "The cloud file is also used by another attachment: it is kept."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,help:elaf_cloud_docs_lite.field_elaf_cloud_file__source_name
+msgid "The cloud file is renamed only when the attachment is renamed in Odoo."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid ""
+"The cloud folder “%s” already belongs to another record: nothing was stored."
+" Rename this record so that its folder name differs."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/controllers/main.py:0
+#, python-format
+msgid "The connection failed: %s"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid "The connection state of an account is set by Cloud Documents only."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid ""
+"The credentials stay on this Odoo server: they are never shown again, never "
+"sent to the browser and never written to the log. Elaf Development runs no "
+"server and sees none of your files."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid "The dashboard could not be loaded"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_domain.py:0
+#, python-format
+msgid ""
+"The field “%(field)s” does not exist on “%(model)s” or you may not read it."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_domain.py:0
+#, python-format
+msgid "The field “%s” cannot be used in a filter."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/controllers/main.py:0
+#, python-format
+msgid ""
+"The file could not be fetched from the cloud right now. Try again later."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid ""
+"The file of this attachment cannot be read from the Odoo file store right "
+"now (missing or unavailable): nothing was sent, it is tried again later."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/panel/cloud_panel.js:0
+#, python-format
+msgid "The files of this record are queued and will be sent in a moment."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_domain.py:0
+#, python-format
+msgid "The filter contains a value that is not allowed."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_domain.py:0
+#, python-format
+msgid "The filter contains nested values that are not allowed."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_domain.py:0
+#, python-format
+msgid "The filter has too many conditions."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_domain.py:0
+#, python-format
+msgid "The filter is nested too deeply."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_domain.py:0
+#, python-format
+msgid ""
+"The filter is not a valid domain: only a list of conditions with literal "
+"values is accepted, for example [(\"state\", \"=\", \"sale\")]."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_domain.py:0
+#, python-format
+msgid "The filter is too long."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_domain.py:0
+#, python-format
+msgid "The filter must be a list of conditions."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_domain.py:0
+#: code:addons/elaf_cloud_docs_lite/models/cloud_domain.py:0
+#, python-format
+msgid "The filter uses “%s”, whose records are not available to you."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,help:elaf_cloud_docs_lite.field_elaf_cloud_rule__sequence
+msgid "The first matching rule (lowest sequence) wins."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "The folder is already up to date."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "The folder no longer exists."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_rule.py:0
+#, python-format
+msgid "The folder template has an unmatched brace."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_rule.py:0
+#, python-format
+msgid "The folder template has more than %s folder levels."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_rule.py:0
+#, python-format
+msgid "The folder template is empty."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_rule.py:0
+#, python-format
+msgid "The folder template is too long."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_rule.py:0
+#, python-format
+msgid "The folder template may not contain “..”."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.js:0
+#, python-format
+msgid "The job is queued again."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_rule.py:0
+#, python-format
+msgid "The last run is set by Cloud Documents only."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_domain.py:0
+#, python-format
+msgid ""
+"The model “%s” cannot be used by a folder rule (unknown, technical or not "
+"readable by you)."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_domain.py:0
+#, python-format
+msgid "The operator “%s” is not allowed in a filter."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid ""
+"The provider of an account with synced files cannot be changed. Create "
+"another account."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/controllers/main.py:0
+#, python-format
+msgid "The provider refused the authorisation: %s"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/controllers/main.py:0
+#, python-format
+msgid "The provider returned no authorisation code."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid ""
+"The provider returned no refresh token. Remove the app's access in your "
+"account settings and connect again."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_edition.py:0
+#, python-format
+msgid "The provider “%s”"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid "The provider “%s” is not available."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.actions.act_window,help:elaf_cloud_docs_lite.action_cloud_job
+msgid "The queue is empty"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_file.py:0
+#: code:addons/elaf_cloud_docs_lite/models/cloud_file.py:0
+#, python-format
+msgid "The record no longer exists."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "The record was deleted in Odoo; its cloud folder is kept."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "The rule or the record no longer exists."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "The stored file has %(stored)s bytes instead of %(sent)s."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.js:0
+#, python-format
+msgid "The sync queue will run in a moment."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_domain.py:0
+#, python-format
+msgid ""
+"The value “%(value)s” does not fit the field “%(field)s” of the filter."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid ""
+"This account still holds cloud-only files: Odoo keeps no other copy of them "
+"and their links would stop working. Bring them back into Odoo first (folder "
+"rule, “Bring files back into Odoo”), then delete the account."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "This action needs the Pro edition."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_secret.py:0
+#, python-format
+msgid ""
+"This authorisation request expired (10 minutes). Start again from the "
+"account."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_secret.py:0
+#, python-format
+msgid "This authorisation request is unknown. Start again from the account."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_secret.py:0
+#, python-format
+msgid ""
+"This authorisation request was already used. Start again from the account."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_secret.py:0
+#, python-format
+msgid ""
+"This authorisation was started by another user. Start it again yourself."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/controllers/main.py:0
+#, python-format
+msgid ""
+"This file belongs to a demo account without a real connection: there is no "
+"cloud copy to download."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_file.py:0
+#, python-format
+msgid "This file has no web address."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid ""
+"This is a demo account created by the demo data: it has no real connection, and its queued\n"
+"                        jobs are not processed. Create a real account to try the sync."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "This job no longer exists."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid "This page could not be loaded"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid "This provider uses access keys: enter them and click Test connection."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/panel/cloud_panel.xml:0
+#, python-format
+msgid "This record has no attachment you may read."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_rule.py:0
+#, python-format
+msgid ""
+"This rule would also cover records you may not read. Narrow its filter, or "
+"ask a user who may read all of them to save it."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_rule__delete_cloud_copy
+msgid "Trash cloud copies of deleted attachments"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid "Try again"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_rule__direction__two_way
+msgid "Two-way"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_edition.py:0
+#, python-format
+msgid "Two-way sync"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Two-way sync (added, renamed and deleted in the cloud)"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Two-way sync: files added, renamed or deleted in the cloud"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__mimetype
+msgid "Type"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,help:elaf_cloud_docs_lite.field_elaf_cloud_file__mimetype
+msgid "Type of the content (kept when the Odoo copy is replaced by a link)."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "Unexpected error (%s)."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_domain.py:0
+#, python-format
+msgid "Unknown operator “%s” in the filter."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Unknown record."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Unlimited"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Unlimited accounts, rules and files"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid ""
+"Up to %s files synced in total (a cumulative counter that never decreases). "
+"Further files wait in the queue as “Needs Pro”."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_log__event__updated
+msgid "Updated"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_job__action__upload
+msgid "Upload / update file"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_log__event__uploaded
+msgid "Uploaded"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_job.py:0
+#, python-format
+msgid "Uploaded to %s."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.res_config_settings_view_form_elaf_cloud
+msgid "Upper bound of jobs handled per account and run (1 to 500)."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_edition.py:0
+#: code:addons/elaf_cloud_docs_lite/models/cloud_edition.py:0
+#: code:addons/elaf_cloud_docs_lite/models/cloud_edition.py:0
+#, python-format
+msgid "Usage counters are maintained by Cloud Documents only."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_usage__used
+msgid "Used"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_oauth_state__used_at
+msgid "Used At"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_oauth_state__user_id
+#: model:res.groups,name:elaf_cloud_docs_lite.group_cloud_user
+msgid "User"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_secret__value
+msgid "Value"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__verified
+msgid "Verified"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_oauth_state__verifier
+msgid "Verifier"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "Waiting for Pro"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid ""
+"Wasabi, MinIO, Backblaze B2, DigitalOcean Spaces: also enter the endpoint "
+"URL and tick \"Path-style addressing\" if your provider needs it."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_file__web_url
+#: model:ir.model.fields,field_description:elaf_cloud_docs_lite.field_elaf_cloud_folder__web_url
+msgid "Web Url"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_rule_form
+msgid "What"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid "What each edition includes, and what your cloud sync does today."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields,help:elaf_cloud_docs_lite.field_elaf_cloud_rule__delete_cloud_copy
+msgid ""
+"When an attachment is deleted in Odoo, move its cloud copy to the provider's"
+" trash (recoverable there). Off: the cloud copy is kept."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_rule_form
+msgid "Where"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model:ir.model.fields.selection,name:elaf_cloud_docs_lite.selection__elaf_cloud_log__event__retry
+msgid "Will retry"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid "You need the Cloud Documents / Manager access right."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_ui.py:0
+#, python-format
+msgid "You need the Cloud Documents / User access right."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/panel/cloud_panel.xml:0
+#, python-format
+msgid ""
+"You see the attachments of this record that your access rights allow. New "
+"and changed attachments are sent by the sync queue every few minutes."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/comparison/cloud_comparison.xml:0
+#, python-format
+msgid "Your cloud sync today (real data)"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.js:0
+#, python-format
+msgid ""
+"Your first files are in the cloud. The Lite edition syncs up to %(limit)s "
+"files in total."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "Your own app registration"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid "authorised"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#. openerp-web
+#: code:addons/elaf_cloud_docs_lite/static/src/dashboard/cloud_dashboard.xml:0
+#, python-format
+msgid "both versions kept"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid "client secret missing"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid "client secret set"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_account_form
+msgid "e.g. Company Google Drive"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: model_terms:ir.ui.view,arch_db:elaf_cloud_docs_lite.view_cloud_rule_form
+msgid "e.g. Sales orders to Google Drive"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_http.py:0
+#, python-format
+msgid "network error (%s)"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid "not authorised yet"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid "secret key missing"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_account.py:0
+#, python-format
+msgid "secret key set"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_http.py:0
+#, python-format
+msgid "unreadable answer (HTTP %s)"
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_domain.py:0
+#: code:addons/elaf_cloud_docs_lite/models/cloud_domain.py:0
+#: code:addons/elaf_cloud_docs_lite/models/cloud_domain.py:0
+#, python-format
+msgid "“%s” is not a valid field path."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_domain.py:0
+#, python-format
+msgid "“any” needs a relational field and a list of conditions."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_rule.py:0
+#, python-format
+msgid ""
+"“{%s}” is not a valid token: use one of {model_label}, {record_name}, {id}, "
+"{year}, {month}, {company}, {partner} or a text/many-to-one field you may "
+"read."
+msgstr ""
+
+#. module: elaf_cloud_docs_lite
+#: code:addons/elaf_cloud_docs_lite/models/cloud_rule.py:0
+#, python-format
+msgid "“{%s}” refers to records you may not read."
+msgstr ""

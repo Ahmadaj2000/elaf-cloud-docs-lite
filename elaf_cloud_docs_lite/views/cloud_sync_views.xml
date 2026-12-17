@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Synced files -->
+    <record id="view_cloud_file_list" model="ir.ui.view">
+        <field name="name">elaf.cloud.file.list</field>
+        <field name="model">elaf.cloud.file</field>
+        <field name="arch" type="xml">
+            <tree string="Synced files" create="0" edit="0" delete="0">
+                <field name="name"/>
+                <field name="record_name"/>
+                <field name="res_model" optional="show"/>
+                <field name="account_id"/>
+                <field name="provider" optional="hide"/>
+                <field name="size" widget="integer" optional="show"/>
+                <field name="verified" optional="hide"/>
+                <field name="state" widget="badge" decoration-success="state in ('synced', 'cloud_only')"
+                       decoration-warning="state in ('needs_pro', 'pending')" decoration-danger="state == 'error'"/>
+                <field name="has_conflict" optional="show"/>
+                <field name="last_sync"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_cloud_file_form" model="ir.ui.view">
+        <field name="name">elaf.cloud.file.form</field>
+        <field name="model">elaf.cloud.file</field>
+        <field name="arch" type="xml">
+            <form string="Synced file" create="0" edit="0" delete="0">
+                <header>
+                    <button name="action_open_cloud" type="object" string="Open in the cloud" attrs="{'invisible': [('web_url', 'in', [False, ''])]}"/>
+                    <button name="action_open_record" type="object" string="Open the record"/>
+                    <field name="state" widget="statusbar" statusbar_visible="pending,synced"/>
+                </header>
+                <sheet>
+                    <div class="alert alert-warning" role="status" attrs="{'invisible': [('has_conflict', '=', False)]}">
+                        <field name="conflict_note" readonly="1"/>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="attachment_id"/>
+                            <field name="record_name"/>
+                            <field name="res_model"/>
+                            <field name="res_id"/>
+                        </group>
+                        <group>
+                            <field name="account_id"/>
+                            <field name="rule_id"/>
+                            <field name="folder_id" options="{'no_open': True}"/>
+                            <field name="size" widget="integer"/>
+                            <field name="verified"/>
+                            <field name="last_sync"/>
+                            <field name="web_url" widget="url"/>
+                            <field name="has_conflict"/>
+                            <field name="last_error" attrs="{'invisible': [('last_error', 'in', [False, ''])]}"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_cloud_file_search" model="ir.ui.view">
+        <field name="name">elaf.cloud.file.search</field>
+        <field name="model">elaf.cloud.file</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="record_name"/>
+                <field name="res_model"/>
+                <field name="account_id"/>
+                <filter name="synced" string="Synced" domain="[('state', 'in', ('synced', 'cloud_only'))]"/>
+                <filter name="cloud_only" string="Cloud only" domain="[('state', '=', 'cloud_only')]"/>
+                <filter name="needs_pro" string="Needs Pro" domain="[('state', '=', 'needs_pro')]"/>
+                <filter name="error" string="Errors" domain="[('state', '=', 'error')]"/>
+                <filter name="conflict" string="Conflicts" domain="[('has_conflict', '=', True)]"/>
+                <separator/>
+                <filter name="group_account" string="Account" context="{'group_by': 'account_id'}"/>
+                <filter name="group_state" string="Status" context="{'group_by': 'state'}"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_cloud_file" model="ir.actions.act_window">
+        <field name="name">Synced files</field>
+        <field name="res_model">elaf.cloud.file</field>
+        <field name="view_mode">tree,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_empty_folder">No file synced yet</p>
+            <p>Files appear here once a rule matches a record and the queue has uploaded its attachments.</p>
+        </field>
+    </record>
+
+    <!-- Queue -->
+    <record id="view_cloud_job_list" model="ir.ui.view">
+        <field name="name">elaf.cloud.job.list</field>
+        <field name="model">elaf.cloud.job</field>
+        <field name="arch" type="xml">
+            <tree string="Sync queue" create="0" edit="0" delete="0">
+                <header>
+                    <button name="action_retry" type="object" string="Retry"/>
+                    <button name="action_cancel" type="object" string="Cancel"/>
+                </header>
+                <field name="create_date" string="Queued on"/>
+                <field name="action"/>
+                <field name="attachment_name"/>
+                <field name="record_name"/>
+                <field name="account_id"/>
+                <field name="state" widget="badge" decoration-success="state == 'done'"
+                       decoration-warning="state in ('pending', 'needs_pro')" decoration-danger="state == 'failed'"/>
+                <field name="attempts" optional="show"/>
+                <field name="next_try" optional="show"/>
+                <field name="error" optional="show"/>
+                <field name="created_by" optional="hide"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_cloud_job_form" model="ir.ui.view">
+        <field name="name">elaf.cloud.job.form</field>
+        <field name="model">elaf.cloud.job</field>
+        <field name="arch" type="xml">
+            <form string="Sync job" create="0" edit="0" delete="0">
+                <header>
+                    <button name="action_retry" type="object" string="Retry" class="btn-primary"
+                            attrs="{'invisible': [('state', 'not in', ['failed', 'cancelled'])]}"/>
+                    <button name="action_cancel" type="object" string="Cancel" attrs="{'invisible': [('state', 'not in', ['pending', 'failed'])]}"/>
+                    <field name="state" widget="statusbar" statusbar_visible="pending,done"/>
+                </header>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="action"/>
+                            <field name="attachment_name"/>
+                            <field name="record_name"/>
+                            <field name="res_model"/>
+                            <field name="res_id"/>
+                        </group>
+                        <group>
+                            <field name="account_id"/>
+                            <field name="rule_id"/>
+                            <field name="attempts"/>
+                            <field name="next_try"/>
+                            <field name="done_at"/>
+                            <field name="created_by"/>
+                            <field name="error"/>
+                        </group>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_cloud_job_search" model="ir.ui.view">
+        <field name="name">elaf.cloud.job.search</field>
+        <field name="model">elaf.cloud.job</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="attachment_name"/>
+                <field name="record_name"/>
+                <field name="account_id"/>
+                <filter name="pending" string="Pending" domain="[('state', '=', 'pending')]"/>
+                <filter name="failed" string="Failed" domain="[('state', '=', 'failed')]"/>
+                <filter name="needs_pro" string="Needs Pro" domain="[('state', '=', 'needs_pro')]"/>
+                <filter name="done" string="Done" domain="[('state', '=', 'done')]"/>
+                <separator/>
+                <filter name="group_state" string="Status" context="{'group_by': 'state'}"/>
+                <filter name="group_account" string="Account" context="{'group_by': 'account_id'}"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_cloud_job" model="ir.actions.act_window">
+        <field name="name">Sync queue</field>
+        <field name="res_model">elaf.cloud.job</field>
+        <field name="view_mode">tree,form</field>
+        <field name="context">{'search_default_pending': 1, 'search_default_failed': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">The queue is empty</p>
+            <p>New and changed attachments of the records covered by a rule are queued here and sent every few minutes.</p>
+        </field>
+    </record>
+
+    <!-- Log -->
+    <record id="view_cloud_log_list" model="ir.ui.view">
+        <field name="name">elaf.cloud.log.list</field>
+        <field name="model">elaf.cloud.log</field>
+        <field name="arch" type="xml">
+            <tree string="Log" create="0" edit="0" delete="0">
+                <field name="create_date" string="Date"/>
+                <field name="event" widget="badge" decoration-success="event in ('uploaded', 'updated', 'pulled', 'connected')"
+                       decoration-warning="event in ('conflict', 'needs_pro', 'retry')" decoration-danger="event in ('failed', 'error')"/>
+                <field name="file_name"/>
+                <field name="res_model" optional="show"/>
+                <field name="res_id" optional="hide"/>
+                <field name="account_id"/>
+                <field name="message"/>
+                <field name="user_id" optional="hide"/>
+                <field name="job_ref" optional="hide"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_cloud_log_search" model="ir.ui.view">
+        <field name="name">elaf.cloud.log.search</field>
+        <field name="model">elaf.cloud.log</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="file_name"/>
+                <field name="message"/>
+                <field name="account_id"/>
+                <filter name="problems" string="Problems" domain="[('event', 'in', ('failed', 'error', 'conflict', 'retry'))]"/>
+                <filter name="conflicts" string="Conflicts" domain="[('event', '=', 'conflict')]"/>
+                <separator/>
+                <filter name="group_event" string="Event" context="{'group_by': 'event'}"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_cloud_log" model="ir.actions.act_window">
+        <field name="name">Log</field>
+        <field name="res_model">elaf.cloud.log</field>
+        <field name="view_mode">tree</field>
+    </record>
+
+    <!-- Client actions -->
+    <record id="action_cloud_dashboard" model="ir.actions.client">
+        <field name="name">Cloud Documents</field>
+        <field name="tag">elaf_cloud_docs_lite.dashboard</field>
+    </record>
+    <record id="action_cloud_comparison" model="ir.actions.client">
+        <field name="name">Lite vs Pro</field>
+        <field name="tag">elaf_cloud_docs_lite.comparison</field>
+    </record>
+</odoo>
