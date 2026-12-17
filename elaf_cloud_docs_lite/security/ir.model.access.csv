@@ -1,0 +1,11 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_elaf_cloud_account_manager,elaf.cloud.account manager,model_elaf_cloud_account,group_cloud_manager,1,0,0,0
+access_elaf_cloud_account_system,elaf.cloud.account system,model_elaf_cloud_account,base.group_system,1,1,1,1
+access_elaf_cloud_rule_manager,elaf.cloud.rule manager,model_elaf_cloud_rule,group_cloud_manager,1,1,1,1
+access_elaf_cloud_file_manager,elaf.cloud.file manager,model_elaf_cloud_file,group_cloud_manager,1,0,0,0
+access_elaf_cloud_folder_manager,elaf.cloud.folder manager,model_elaf_cloud_folder,group_cloud_manager,1,0,0,0
+access_elaf_cloud_job_manager,elaf.cloud.job manager,model_elaf_cloud_job,group_cloud_manager,1,0,0,0
+access_elaf_cloud_log_manager,elaf.cloud.log manager,model_elaf_cloud_log,group_cloud_manager,1,0,0,0
+access_elaf_cloud_usage_user,elaf.cloud.usage user,model_elaf_cloud_usage,group_cloud_user,1,0,0,0
+access_elaf_cloud_secret_none,elaf.cloud.secret (no access),model_elaf_cloud_secret,base.group_system,0,0,0,0
+access_elaf_cloud_oauth_state_none,elaf.cloud.oauth.state (no access),model_elaf_cloud_oauth_state,base.group_system,0,0,0,0
