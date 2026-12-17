@@ -1,0 +1,175 @@
+import { Component, onWillStart, useState } from "@odoo/owl";
+import { _t } from "@web/core/l10n/translation";
+import { registry } from "@web/core/registry";
+import { useService } from "@web/core/utils/hooks";
+
+/** Western digits whatever the user language (spec §7). */
+export function formatInt(value) {
+    return Math.round(Number(value) || 0).toLocaleString("en-US");
+}
+
+export function formatBytes(value) {
+    let n = Number(value) || 0;
+    const units = ["B", "KB", "MB", "GB", "TB"];
+    let i = 0;
+    while (n >= 1024 && i < units.length - 1) {
+        n /= 1024;
+        i++;
+    }
+    return `${n.toLocaleString("en-US", { maximumFractionDigits: i ? 1 : 0 })} ${units[i]}`;
+}
+
+/**
+ * Whole sentences with their numbers (one translatable string each): the word order and the noun
+ * form after a number can be adapted in every language.
+ */
+export const labels = {
+    accountsHint(k) {
+        const parts = [_t("%(count)s connected", { count: formatInt(k.accounts_connected) })];
+        if (k.accounts_error) {
+            parts.push(_t("%(count)s in error", { count: formatInt(k.accounts_error) }));
+        }
+        if (k.accounts_demo) {
+            parts.push(_t("%(count)s demo", { count: formatInt(k.accounts_demo) }));
+        }
+        return parts.join(" · ");
+    },
+    inTotal: (count) => _t("%(count)s in total", { count: formatInt(count) }),
+    pending: (count) => _t("%(count)s pending", { count: formatInt(count) }),
+    queueHint(k) {
+        const parts = [_t("%(count)s failed", { count: formatInt(k.failed) })];
+        if (k.needs_pro) {
+            parts.push(_t("%(count)s waiting for Pro", { count: formatInt(k.needs_pro) }));
+        }
+        return parts.join(" · ");
+    },
+    cloudOnly: (count) => _t("%(count)s cloud-only files", { count: formatInt(count) }),
+    filesOf: (u) => _t("%(used)s of %(limit)s files", { used: formatInt(u.files_used), limit: formatInt(u.files_limit) }),
+    rulesOf: (u) => _t("%(used)s of %(limit)s folder rules", { used: formatInt(u.rules_used), limit: formatInt(u.rules_limit) }),
+    accountsOf: (u) => _t("%(used)s of %(limit)s cloud accounts", { used: formatInt(u.accounts_used), limit: formatInt(u.accounts_limit) }),
+    filesLeft: (count) => _t("%(count)s files left", { count: formatInt(count) }),
+    waitingForPro: (count) => _t("%(count)s files waiting for Pro", { count: formatInt(count) }),
+};
+
+export class ElafCloudDashboard extends Component {
+    static template = "elaf_cloud_docs_lite.Dashboard";
+    static props = ["*"];
+
+    setup() {
+        this.orm = useService("orm");
+        this.action = useService("action");
+        this.notification = useService("notification");
+        this.state = useState({ loading: true, error: null, data: null, busy: false });
+        this.loadSeq = 0;
+        this.formatInt = formatInt;
+        this.formatBytes = formatBytes;
+        this.labels = labels;
+        onWillStart(() => this.load());
+    }
+
+    async load() {
+        // Only the latest request may update the page: an older, slower answer never wins.
+        const seq = ++this.loadSeq;
+        this.state.loading = true;
+        this.state.error = null;
+        try {
+            const data = await this.orm.call("elaf.cloud.dashboard", "get_dashboard_data", []);
+            if (seq === this.loadSeq) {
+                this.state.data = data;
+            }
+        } catch (e) {
+            if (seq === this.loadSeq) {
+                this.state.error = (e && e.data && e.data.message) || (e && e.message) || String(e);
+            }
+        } finally {
+            if (seq === this.loadSeq) {
+                this.state.loading = false;
+            }
+        }
+    }
+
+    open(key) {
+        const act = this.state.data && this.state.data.actions[key];
+        if (act) {
+            this.action.doAction(act);
+        }
+    }
+
+    onKpiKey(ev, key) {
+        if (ev.key === "Enter" || ev.key === " ") {
+            ev.preventDefault();
+            this.open(key);
+        }
+    }
+
+    openRecord(model, id) {
+        this.action.doAction({ type: "ir.actions.act_window", res_model: model, res_id: id, views: [[false, "form"]] });
+    }
+
+    openAccounts() {
+        this.action.doAction("elaf_cloud_docs_lite.action_cloud_account");
+    }
+
+    openRules() {
+        this.action.doAction("elaf_cloud_docs_lite.action_cloud_rule");
+    }
+
+    openComparison() {
+        this.action.doAction("elaf_cloud_docs_lite.action_cloud_comparison");
+    }
+
+    async retry(jobId) {
+        if (this.state.busy) {
+            return;
+        }
+        this.state.busy = true;
+        try {
+            await this.orm.call("elaf.cloud.dashboard", "retry_job", [jobId]);
+            this.notification.add(_t("The job is queued again."), { type: "success" });
+            await this.load();
+        } finally {
+            this.state.busy = false;
+        }
+    }
+
+    async runNow() {
+        if (this.state.busy) {
+            return;
+        }
+        this.state.busy = true;
+        try {
+            await this.orm.call("elaf.cloud.dashboard", "run_now", []);
+            this.notification.add(_t("The sync queue will run in a moment."), { type: "info" });
+        } finally {
+            this.state.busy = false;
+        }
+    }
+
+    accountTone(state) {
+        return { connected: "ok", error: "bad", demo: "", draft: "warn" }[state] || "";
+    }
+
+    quotaPct(account) {
+        if (!account.quota_total) {
+            return 0;
+        }
+        return Math.min(100, Math.round((account.quota_used * 100) / account.quota_total));
+    }
+
+    get milestoneText() {
+        const d = this.state.data;
+        if (!d || !d.milestone) {
+            return "";
+        }
+        const u = d.usage;
+        if (d.milestone === "exhausted") {
+            return _t("The Lite allowance of %(limit)s files is used. Files already synced stay available; new files wait in the queue as “Needs Pro” (%(waiting)s now).", { limit: formatInt(u.files_limit), waiting: formatInt(u.needs_pro) });
+        }
+        if (d.milestone === "warn") {
+            return _t("%(used)s of %(limit)s files of the Lite allowance are used.", { used: formatInt(u.files_used), limit: formatInt(u.files_limit) });
+        }
+        return _t("Your first files are in the cloud. The Lite edition syncs up to %(limit)s files in total.", { limit: formatInt(u.files_limit) });
+    }
+}
+
+registry.category("actions").add("elaf_cloud_docs_lite.dashboard", ElafCloudDashboard);
